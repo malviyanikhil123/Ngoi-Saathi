@@ -1,0 +1,1837 @@
+[
+    {
+        "ngo_card_img": "https://example.com/ngo-logo.jpg",   
+        "name": "Sewa Sansthan",
+        "type": "Trust",
+        "registrationNumber": "NGO-2025-98765",
+        "NGOregistrationNumber": "TRUST-IND-2025-45678",
+        "establishedYear": 2012,
+        "categories": ["Child Welfare", "Women Empowerment"],
+        "contactDetails": {
+          "email": "contact@annapurnatrust.org",
+          "phone": "+91 9876543210",
+          "website": "https://annapurnatrust.org"
+        },
+        "address": {
+          "street": "5th Cross, Indiranagar",
+          "city": "Bengaluru",
+          "state": "Karnataka",
+          "country": "India",
+          "postalCode": "560038"
+        },
+        "panNumber": "ABCDE1234F",
+        "twelveARegNumber": "12A-2025-65432",
+        "eightyGRegNumber": "80G-2025-78901",
+        "fcraNumber": "FCRA-2025-12345",
+        "gstin": "29ABCDE1234F1Z5",
+        "bankDetails": {
+          "accountNumber": "123456789012",
+          "bankName": "State Bank of India",
+          "ifscCode": "SBIN0001234",
+          "branchAddress": "MG Road, Bengaluru"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "987654321098",
+          "bankName": "State Bank of India",
+          "ifscCode": "SBIN0005678",
+          "branchAddress": "Connaught Place, Delhi"
+        },
+        "boardMembers": [
+          {
+            "name": "Dr. Rajesh Khanna",
+            "designation": "Founder",
+            "aadhaarNumber": "123456789012",
+            "panNumber": "ABCDE5432Z",
+            "contactNumber": "+91 9988776655"
+          }
+        ],
+        "shortdescription": "Annapurna Welfare Trust is dedicated to eradicating hunger and empowering underprivileged communities through food security and education initiatives.",
+        "description": "Since 2012, Annapurna Welfare Trust has been actively working to ensure no child goes to bed hungry. Through our mid-day meal programs and vocational training for women, we strive to build a self-sufficient community.",
+        "goals": ["Provide free meals to 50,000 children annually", "Empower 10,000 women through vocational training"],
+        "documents": {
+          "registrationCertificate": "https://example.com/documents/registration.pdf",
+          "panCard": "https://example.com/documents/pan.pdf",
+          "twelveACertificate": "https://example.com/documents/12A.pdf",
+          "eightyGCertificate": "https://example.com/documents/80G.pdf",
+          "bankStatement": "https://example.com/documents/bank-statement.pdf",
+          "moaAoa": "https://example.com/documents/moa-aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/annapurnatrust",
+          "twitter": "https://twitter.com/annapurnatrust",
+          "instagram": "https://instagram.com/annapurnatrust",
+          "linkedin": "https://linkedin.com/company/annapurnatrust"
+        },
+        "achievements": ["Awarded Best NGO in Karnataka - 2023", "Served over 1 million meals since inception"],
+        "images": {
+          "logo": "https://example.com/images/logo.jpg",
+          "gallery": [
+            "https://example.com/images/event1.jpg",
+            "https://example.com/images/event2.jpg"
+          ]
+        },
+        "activeStatus": true,
+        "createdAt": "2025-04-02T00:00:00.000Z",
+        "updatedAt": "2025-04-02T00:00:00.000Z"
+      },
+      
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg", 
+        "name": "Indian Welfare Foundation",
+        "type": "Trust",
+        "registrationNumber": "NGO-2025-12345",
+        "NGOregistrationNumber": "IND-TRUST-987654",
+        "establishedYear": 2010,
+        "categories": ["Education", "Healthcare"],
+        "contactDetails": {
+          "email": "contact@indianwelfare.org",
+          "phone": "+91-9876543210",
+          "website": "https://indianwelfare.org"
+        },
+        "address": {
+          "street": "123 NGO Street",
+          "city": "New Delhi",
+          "state": "Delhi",
+          "country": "India",
+          "postalCode": "110001"
+        },
+        "panNumber": "ABCDE1234F",
+        "twelveARegNumber": "12A-IND-56789",
+        "eightyGRegNumber": "80G-IND-34567",
+        "fcraNumber": "FCRA-IND-12345",
+        "gstin": "GSTIN123456789",
+        "bankDetails": {
+          "accountNumber": "123456789012",
+          "bankName": "State Bank of India",
+          "ifscCode": "SBIN0001234",
+          "branchAddress": "SBI Main Branch, Delhi"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "987654321012",
+          "bankName": "Punjab National Bank",
+          "ifscCode": "PNB0004567",
+          "branchAddress": "PNB International Branch, Delhi"
+        },
+        "boardMembers": [
+          {
+            "name": "Rajesh Kumar",
+            "designation": "Founder",
+            "aadhaarNumber": "123456789012",
+            "panNumber": "ABCDE5678F",
+            "contactNumber": "+91-9876543211"
+          },
+          {
+            "name": "Anita Sharma",
+            "designation": "Trustee",
+            "aadhaarNumber": "234567890123",
+            "panNumber": "ABCDE6789G",
+            "contactNumber": "+91-9876543212"
+          },
+          {
+            "name": "Vikram Singh",
+            "designation": "Director",
+            "aadhaarNumber": "345678901234",
+            "panNumber": "ABCDE7890H",
+            "contactNumber": "+91-9876543213"
+          }
+        ],
+        "shortdescription": "An NGO dedicated to improving education and healthcare in underprivileged communities across India.",
+        "description": "Indian Welfare Foundation is committed to providing quality education and healthcare services to marginalized sections of society. Since 2010, we have impacted thousands of lives through our various initiatives, including free medical camps, scholarship programs, and skill development workshops.",
+        "goals": ["Improve literacy rates", "Provide medical aid", "Empower underprivileged communities"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/indianwelfare",
+          "twitter": "https://twitter.com/indianwelfare",
+          "instagram": "https://instagram.com/indianwelfare",
+          "linkedin": "https://linkedin.com/company/indianwelfare"
+        },
+        "achievements": ["Educated over 10,000 children", "Organized 500+ free health camps"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",    
+        "name": "Helping Hands Foundation",
+        "type": "Society",
+        "registrationNumber": "NGO-2025-65432",
+        "NGOregistrationNumber": "IND-SOCIETY-567890",
+        "establishedYear": 2015,
+        "categories": ["Women Empowerment", "Child Welfare"],
+        "contactDetails": {
+          "email": "support@helpinghands.org",
+          "phone": "+91-8765432109",
+          "website": "https://helpinghands.org"
+        },
+        "address": {
+          "street": "456 NGO Lane",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "country": "India",
+          "postalCode": "400001"
+        },
+        "panNumber": "XYZAB1234K",
+        "twelveARegNumber": "12A-IND-67890",
+        "eightyGRegNumber": "80G-IND-45678",
+        "fcraNumber": "FCRA-IND-67890",
+        "gstin": "GSTIN987654321",
+        "bankDetails": {
+          "accountNumber": "987654321098",
+          "bankName": "HDFC Bank",
+          "ifscCode": "HDFC0001234",
+          "branchAddress": "HDFC Main Branch, Mumbai"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "123456789098",
+          "bankName": "ICICI Bank",
+          "ifscCode": "ICIC0005678",
+          "branchAddress": "ICICI International Branch, Mumbai"
+        },
+        "boardMembers": [
+          {
+            "name": "Pooja Mehta",
+            "designation": "Founder",
+            "aadhaarNumber": "456789012345",
+            "panNumber": "XYZAB5678K",
+            "contactNumber": "+91-8765432101"
+          },
+          {
+            "name": "Amit Verma",
+            "designation": "Trustee",
+            "aadhaarNumber": "567890123456",
+            "panNumber": "XYZAB6789L",
+            "contactNumber": "+91-8765432102"
+          },
+          {
+            "name": "Neha Sharma",
+            "designation": "Director",
+            "aadhaarNumber": "678901234567",
+            "panNumber": "XYZAB7890M",
+            "contactNumber": "+91-8765432103"
+          }
+        ],
+        "shortdescription": "A dedicated NGO focused on empowering women and supporting child welfare programs in India.",
+        "description": "Helping Hands Foundation aims to uplift women through skill development, education, and entrepreneurship opportunities while also ensuring the welfare and education of underprivileged children.",
+        "goals": ["Empower women with skills", "Support education for all children", "Promote gender equality"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/helpinghands",
+          "twitter": "https://twitter.com/helpinghands",
+          "instagram": "https://instagram.com/helpinghands",
+          "linkedin": "https://linkedin.com/company/helpinghands"
+        },
+        "achievements": ["Helped over 5,000 women start businesses", "Provided education to 8,000 children"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",       
+        "name": "Bright Future Foundation",
+        "type": "Section 8 Company",
+        "registrationNumber": "NGO-2025-78902",
+        "NGOregistrationNumber": "IND-SEC8-345678",
+        "establishedYear": 2018,
+        "categories": ["Environment", "Animal Welfare"],
+        "contactDetails": {
+          "email": "info@brightfuture.org",
+          "phone": "+91-7654321098",
+          "website": "https://brightfuture.org"
+        },
+        "address": {
+          "street": "789 Green Avenue",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "country": "India",
+          "postalCode": "560001"
+        },
+        "panNumber": "LMNOP1234Z",
+        "twelveARegNumber": "12A-IND-78901",
+        "eightyGRegNumber": "80G-IND-56789",
+        "fcraNumber": "FCRA-IND-78901",
+        "gstin": "GSTIN654321098",
+        "bankDetails": {
+          "accountNumber": "654321098765",
+          "bankName": "Axis Bank",
+          "ifscCode": "AXIS0001234",
+          "branchAddress": "Axis Main Branch, Bangalore"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "210987654321",
+          "bankName": "Kotak Mahindra Bank",
+          "ifscCode": "KOTAK0005678",
+          "branchAddress": "Kotak International Branch, Bangalore"
+        },
+        "boardMembers": [
+          {
+            "name": "Suresh Menon",
+            "designation": "Founder",
+            "aadhaarNumber": "678901234890",
+            "panNumber": "LMNOP5678Z",
+            "contactNumber": "+91-7654321091"
+          },
+          {
+            "name": "Ritika Kapoor",
+            "designation": "Trustee",
+            "aadhaarNumber": "789012345901",
+            "panNumber": "LMNOP6789X",
+            "contactNumber": "+91-7654321092"
+          },
+          {
+            "name": "Arjun Patel",
+            "designation": "Director",
+            "aadhaarNumber": "890123456012",
+            "panNumber": "LMNOP7890Y",
+            "contactNumber": "+91-7654321093"
+          }
+        ],
+        "shortdescription": "An NGO working towards environmental conservation and animal welfare across India.",
+        "description": "Bright Future Foundation is committed to creating a sustainable future by addressing climate change, conservation of natural resources, and protecting animals. We conduct afforestation drives, rescue stray animals, and promote eco-friendly initiatives.",
+        "goals": ["Plant 1 million trees", "Rescue and rehabilitate stray animals", "Promote sustainable living"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/brightfuture",
+          "twitter": "https://twitter.com/brightfuture",
+          "instagram": "https://instagram.com/brightfuture",
+          "linkedin": "https://linkedin.com/company/brightfuture"
+        },
+        "achievements": ["Planted over 500,000 trees", "Rescued 2,000 stray animals"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",     
+        "name": "Hope and Care Foundation",
+        "type": "Trust",
+        "registrationNumber": "NGO-2025-78945",
+        "NGOregistrationNumber": "IND-TRUST-456789",
+        "establishedYear": 2025,
+        "categories": ["Healthcare", "Child Welfare"],
+        "contactDetails": {
+          "email": "contact@hopeandcare.org",
+          "phone": "+91-9123456789",
+          "website": "https://hopeandcare.org"
+        },
+        "address": {
+          "street": "25 Charity Lane",
+          "city": "Hyderabad",
+          "state": "Telangana",
+          "country": "India",
+          "postalCode": "500001"
+        },
+        "panNumber": "PQRSX1234L",
+        "twelveARegNumber": "12A-IND-90876",
+        "eightyGRegNumber": "80G-IND-76543",
+        "fcraNumber": "FCRA-IND-23456",
+        "gstin": "GSTIN876543210",
+        "bankDetails": {
+          "accountNumber": "456789012345",
+          "bankName": "Bank of Baroda",
+          "ifscCode": "BARB0001234",
+          "branchAddress": "BOB Main Branch, Hyderabad"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "567890123456",
+          "bankName": "Canara Bank",
+          "ifscCode": "CNRB0005678",
+          "branchAddress": "Canara International Branch, Hyderabad"
+        },
+        "boardMembers": [
+          {
+            "name": "Deepak Reddy",
+            "designation": "Founder",
+            "aadhaarNumber": "901234567890",
+            "panNumber": "PQRSX5678L",
+            "contactNumber": "+91-9123456781"
+          },
+          {
+            "name": "Sneha Agarwal",
+            "designation": "Trustee",
+            "aadhaarNumber": "012345678901",
+            "panNumber": "PQRSX6789M",
+            "contactNumber": "+91-9123456782"
+          },
+          {
+            "name": "Amit Sharma",
+            "designation": "Director",
+            "aadhaarNumber": "123456789012",
+            "panNumber": "PQRSX7890N",
+            "contactNumber": "+91-9123456783"
+          }
+        ],
+        "shortdescription": "An NGO committed to providing healthcare support and child welfare programs in India.",
+        "description": "Hope and Care Foundation focuses on delivering medical aid to underserved communities and ensuring child welfare through nutrition, education, and healthcare programs. Our goal is to create a healthier and happier future for every child.",
+        "goals": ["Provide free healthcare to 100,000 people", "Improve child nutrition programs", "Support orphanages with essential medical care"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/hopeandcare",
+          "twitter": "https://twitter.com/hopeandcare",
+          "instagram": "https://instagram.com/hopeandcare",
+          "linkedin": "https://linkedin.com/company/hopeandcare"
+        },
+        "achievements": ["Provided healthcare to 50,000 underprivileged individuals", "Supported 200 orphanages with medical aid"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",   
+        "name": "Udaan Foundation",
+        "type": "Society",
+        "registrationNumber": "NGO-2025-98565",
+        "NGOregistrationNumber": "IND-SOCIETY-567123",
+        "establishedYear": 2025,
+        "categories": ["Education", "Women Empowerment"],
+        "contactDetails": {
+          "email": "support@udaanfoundation.org",
+          "phone": "+91-9988776655",
+          "website": "https://udaanfoundation.org"
+        },
+        "address": {
+          "street": "15 Hope Street",
+          "city": "Delhi",
+          "state": "Delhi",
+          "country": "India",
+          "postalCode": "110001"
+        },
+        "panNumber": "ABCDE1234F",
+        "twelveARegNumber": "12A-IND-34567",
+        "eightyGRegNumber": "80G-IND-23456",
+        "fcraNumber": "FCRA-IND-45678",
+        "gstin": "GSTIN123456789",
+        "bankDetails": {
+          "accountNumber": "112233445566",
+          "bankName": "State Bank of India",
+          "ifscCode": "SBIN0001234",
+          "branchAddress": "SBI Main Branch, Delhi"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "998877665544",
+          "bankName": "Punjab National Bank",
+          "ifscCode": "PNB0005678",
+          "branchAddress": "PNB International Branch, Delhi"
+        },
+        "boardMembers": [
+          {
+            "name": "Ravi Kapoor",
+            "designation": "Founder",
+            "aadhaarNumber": "123456789123",
+            "panNumber": "ABCDE5678F",
+            "contactNumber": "+91-9988776601"
+          },
+          {
+            "name": "Meera Sharma",
+            "designation": "Trustee",
+            "aadhaarNumber": "234567891234",
+            "panNumber": "ABCDE6789G",
+            "contactNumber": "+91-9988776602"
+          },
+          {
+            "name": "Arjun Verma",
+            "designation": "Director",
+            "aadhaarNumber": "345678912345",
+            "panNumber": "ABCDE7890H",
+            "contactNumber": "+91-9988776603"
+          }
+        ],
+        "shortdescription": "A non-profit organization dedicated to empowering women and providing quality education to underprivileged children.",
+        "description": "Udaan Foundation aims to uplift women through vocational training, skill development, and financial independence programs. It also runs various educational initiatives to ensure access to quality education for children from economically weaker sections.",
+        "goals": ["Provide free education to 50,000 children", "Train 10,000 women in vocational skills", "Promote digital literacy among rural communities"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/udaanfoundation",
+          "twitter": "https://twitter.com/udaanfoundation",
+          "instagram": "https://instagram.com/udaanfoundation",
+          "linkedin": "https://linkedin.com/company/udaanfoundation"
+        },
+        "achievements": ["Educated over 20,000 children", "Trained 5,000 women in entrepreneurship programs"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",  
+        "name": "Sankalp Seva Trust",
+        "type": "Trust",
+        "registrationNumber": "NGO-2025-55432",
+        "NGOregistrationNumber": "IND-TRUST-876543",
+        "establishedYear": 2025,
+        "categories": ["Healthcare", "Environment"],
+        "contactDetails": {
+          "email": "contact@sankalpseva.org",
+          "phone": "+91-9876543210",
+          "website": "https://sankalpseva.org"
+        },
+        "address": {
+          "street": "42 Welfare Road",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "country": "India",
+          "postalCode": "400001"
+        },
+        "panNumber": "XYZAB1234C",
+        "twelveARegNumber": "12A-IND-54321",
+        "eightyGRegNumber": "80G-IND-67890",
+        "fcraNumber": "FCRA-IND-34567",
+        "gstin": "GSTIN0987654321",
+        "bankDetails": {
+          "accountNumber": "112244668899",
+          "bankName": "ICICI Bank",
+          "ifscCode": "ICIC0001234",
+          "branchAddress": "ICICI Main Branch, Mumbai"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "223344556677",
+          "bankName": "HDFC Bank",
+          "ifscCode": "HDFC0005678",
+          "branchAddress": "HDFC International Branch, Mumbai"
+        },
+        "boardMembers": [
+          {
+            "name": "Rajesh Mehta",
+            "designation": "Founder",
+            "aadhaarNumber": "567890123456",
+            "panNumber": "XYZAB5678C",
+            "contactNumber": "+91-9876543201"
+          },
+          {
+            "name": "Neha Singh",
+            "designation": "Trustee",
+            "aadhaarNumber": "678901234567",
+            "panNumber": "XYZAB6789D",
+            "contactNumber": "+91-9876543202"
+          },
+          {
+            "name": "Aakash Verma",
+            "designation": "Director",
+            "aadhaarNumber": "789012345678",
+            "panNumber": "XYZAB7890E",
+            "contactNumber": "+91-9876543203"
+          }
+        ],
+        "shortdescription": "A non-profit organization working towards better healthcare and environmental sustainability.",
+        "description": "Sankalp Seva Trust is dedicated to providing free healthcare services to underprivileged communities and promoting environmental sustainability through afforestation and waste management programs.",
+        "goals": ["Set up 100 free health camps", "Plant 500,000 trees", "Promote sustainable waste management practices"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/sankalpseva",
+          "twitter": "https://twitter.com/sankalpseva",
+          "instagram": "https://instagram.com/sankalpseva",
+          "linkedin": "https://linkedin.com/company/sankalpseva"
+        },
+        "achievements": ["Provided medical aid to over 30,000 people", "Planted 200,000 trees in urban areas"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg", 
+        "name": "Jeevan Jyoti Foundation",
+        "type": "Section 8 Company",
+        "registrationNumber": "NGO-2025-11223",
+        "NGOregistrationNumber": "IND-SEC8-334455",
+        "establishedYear": 2025,
+        "categories": ["Child Welfare", "Education"],
+        "contactDetails": {
+          "email": "info@jeevanjyoti.org",
+          "phone": "+91-9876541234",
+          "website": "https://jeevanjyoti.org"
+        },
+        "address": {
+          "street": "56 Hope Avenue",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "country": "India",
+          "postalCode": "560001"
+        },
+        "panNumber": "LMNOP1234Q",
+        "twelveARegNumber": "12A-IND-87654",
+        "eightyGRegNumber": "80G-IND-34567",
+        "fcraNumber": "FCRA-IND-56789",
+        "gstin": "GSTIN1234509876",
+        "bankDetails": {
+          "accountNumber": "445566778899",
+          "bankName": "Axis Bank",
+          "ifscCode": "AXIS0001234",
+          "branchAddress": "Axis Main Branch, Bangalore"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "556677889900",
+          "bankName": "Kotak Mahindra Bank",
+          "ifscCode": "KKBK0005678",
+          "branchAddress": "Kotak International Branch, Bangalore"
+        },
+        "boardMembers": [
+          {
+            "name": "Anil Kumar",
+            "designation": "Founder",
+            "aadhaarNumber": "901234567890",
+            "panNumber": "LMNOP5678Q",
+            "contactNumber": "+91-9876541201"
+          },
+          {
+            "name": "Priya Sharma",
+            "designation": "Director",
+            "aadhaarNumber": "012345678901",
+            "panNumber": "LMNOP6789R",
+            "contactNumber": "+91-9876541202"
+          },
+          {
+            "name": "Sandeep Yadav",
+            "designation": "Trustee",
+            "aadhaarNumber": "123456789012",
+            "panNumber": "LMNOP7890S",
+            "contactNumber": "+91-9876541203"
+          }
+        ],
+        "shortdescription": "An NGO dedicated to child welfare and education for underprivileged children across India.",
+        "description": "Jeevan Jyoti Foundation works towards providing free education, shelter, and healthcare to children in need. We strive to create a brighter future by ensuring that every child has access to quality education and a safe environment.",
+        "goals": ["Educate 100,000 children by 2030", "Build 50 new schools in rural areas", "Provide healthcare to 25,000 orphaned children"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/jeevanjyotifoundation",
+          "twitter": "https://twitter.com/jeevanjyotifoundation",
+          "instagram": "https://instagram.com/jeevanjyotifoundation",
+          "linkedin": "https://linkedin.com/company/jeevanjyotifoundation"
+        },
+        "achievements": ["Educated over 30,000 children", "Built 15 schools in remote villages"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",  
+        "name": "Pragati Foundation",
+        "type": "Trust",
+        "registrationNumber": "NGO-2025-77889",
+        "NGOregistrationNumber": "IND-TRUST-556677",
+        "establishedYear": 2025,
+        "categories": ["Women Empowerment", "Healthcare"],
+        "contactDetails": {
+          "email": "contact@pragatifoundation.org",
+          "phone": "+91-8765432190",
+          "website": "https://pragatifoundation.org"
+        },
+        "address": {
+          "street": "21 Harmony Lane",
+          "city": "Pune",
+          "state": "Maharashtra",
+          "country": "India",
+          "postalCode": "411001"
+        },
+        "panNumber": "QRSTU1234V",
+        "twelveARegNumber": "12A-IND-99876",
+        "eightyGRegNumber": "80G-IND-55443",
+        "fcraNumber": "FCRA-IND-66789",
+        "gstin": "GSTIN0987612345",
+        "bankDetails": {
+          "accountNumber": "667788990011",
+          "bankName": "Bank of Baroda",
+          "ifscCode": "BARB0001234",
+          "branchAddress": "Bank of Baroda Main Branch, Pune"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "778899001122",
+          "bankName": "Union Bank of India",
+          "ifscCode": "UBIN0005678",
+          "branchAddress": "Union Bank International Branch, Pune"
+        },
+        "boardMembers": [
+          {
+            "name": "Sneha Patel",
+            "designation": "Founder",
+            "aadhaarNumber": "789012345678",
+            "panNumber": "QRSTU5678V",
+            "contactNumber": "+91-8765432101"
+          },
+          {
+            "name": "Raj Malhotra",
+            "designation": "Trustee",
+            "aadhaarNumber": "890123456789",
+            "panNumber": "QRSTU6789W",
+            "contactNumber": "+91-8765432102"
+          },
+          {
+            "name": "Kiran Joshi",
+            "designation": "Director",
+            "aadhaarNumber": "901234567890",
+            "panNumber": "QRSTU7890X",
+            "contactNumber": "+91-8765432103"
+          }
+        ],
+        "shortdescription": "Pragati Foundation is committed to women's empowerment and providing healthcare services to underprivileged communities.",
+        "description": "Pragati Foundation runs vocational training programs for women to help them become financially independent. It also organizes free medical camps in rural areas, offering essential healthcare services to those in need.",
+        "goals": ["Empower 50,000 women with job-oriented skills", "Provide healthcare to 100,000 people", "Set up women-led self-help groups across 200 villages"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/pragatifoundation",
+          "twitter": "https://twitter.com/pragatifoundation",
+          "instagram": "https://instagram.com/pragatifoundation",
+          "linkedin": "https://linkedin.com/company/pragatifoundation"
+        },
+        "achievements": ["Trained 20,000 women in entrepreneurship", "Organized 300 free medical camps"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",    
+        "name": "Udaan Welfare Society",
+        "type": "Society",
+        "registrationNumber": "NGO-2025-99234",
+        "NGOregistrationNumber": "IND-SOC-445566",
+        "establishedYear": 2025,
+        "categories": ["Education", "Child Welfare"],
+        "contactDetails": {
+          "email": "support@udaanwelfare.org",
+          "phone": "+91-9988776655",
+          "website": "https://udaanwelfare.org"
+        },
+        "address": {
+          "street": "15 Bright Future Road",
+          "city": "Jaipur",
+          "state": "Rajasthan",
+          "country": "India",
+          "postalCode": "302001"
+        },
+        "panNumber": "UVWXY1234Z",
+        "twelveARegNumber": "12A-IND-44556",
+        "eightyGRegNumber": "80G-IND-66778",
+        "fcraNumber": "FCRA-IND-99887",
+        "gstin": "GSTIN8765432109",
+        "bankDetails": {
+          "accountNumber": "554433221100",
+          "bankName": "Punjab National Bank",
+          "ifscCode": "PUNB0001234",
+          "branchAddress": "PNB Main Branch, Jaipur"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "667788990022",
+          "bankName": "Canara Bank",
+          "ifscCode": "CNRB0005678",
+          "branchAddress": "Canara Bank International Branch, Jaipur"
+        },
+        "boardMembers": [
+          {
+            "name": "Vikas Sharma",
+            "designation": "Founder",
+            "aadhaarNumber": "678901234567",
+            "panNumber": "UVWXY5678Z",
+            "contactNumber": "+91-9988776601"
+          },
+          {
+            "name": "Pooja Mishra",
+            "designation": "Trustee",
+            "aadhaarNumber": "789012345678",
+            "panNumber": "UVWXY6789A",
+            "contactNumber": "+91-9988776602"
+          },
+          {
+            "name": "Ankit Verma",
+            "designation": "Director",
+            "aadhaarNumber": "890123456789",
+            "panNumber": "UVWXY7890B",
+            "contactNumber": "+91-9988776603"
+          }
+        ],
+        "shortdescription": "Udaan Welfare Society works to provide education and better living conditions for underprivileged children.",
+        "description": "Udaan Welfare Society aims to uplift children by offering quality education, shelter, and essential life skills. Our mission is to create equal opportunities for every child in India, regardless of their socio-economic background.",
+        "goals": ["Educate 200,000 children by 2030", "Build 100 learning centers in rural areas", "Provide vocational training to 50,000 youth"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/udaanwelfare",
+          "twitter": "https://twitter.com/udaanwelfare",
+          "instagram": "https://instagram.com/udaanwelfare",
+          "linkedin": "https://linkedin.com/company/udaanwelfare"
+        },
+        "achievements": ["Educated over 50,000 children", "Built 25 learning centers across Rajasthan"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",  
+        "name": "Pragati Seva Trust",
+        "type": "Trust",
+        "registrationNumber": "NGO-2025-90321",
+        "NGOregistrationNumber": "IND-TRUST-778899",
+        "establishedYear": 2025,
+        "categories": ["Healthcare", "Environment"],
+        "contactDetails": {
+          "email": "info@pragatisevatrust.org",
+          "phone": "+91-9876123456",
+          "website": "https://pragatisevatrust.org"
+        },
+        "address": {
+          "street": "45 Green Hope Lane",
+          "city": "Bengaluru",
+          "state": "Karnataka",
+          "country": "India",
+          "postalCode": "560001"
+        },
+        "panNumber": "ABCDF1234X",
+        "twelveARegNumber": "12A-IND-554433",
+        "eightyGRegNumber": "80G-IND-112233",
+        "fcraNumber": "FCRA-IND-44556",
+        "gstin": "GSTIN5544332211",
+        "bankDetails": {
+          "accountNumber": "223344556677",
+          "bankName": "State Bank of India",
+          "ifscCode": "SBIN0005678",
+          "branchAddress": "SBI Main Branch, Bengaluru"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "112233445566",
+          "bankName": "ICICI Bank",
+          "ifscCode": "ICIC0002345",
+          "branchAddress": "ICICI International Branch, Bengaluru"
+        },
+        "boardMembers": [
+          {
+            "name": "Anil Kumar",
+            "designation": "Founder",
+            "aadhaarNumber": "567890123456",
+            "panNumber": "ABCDF5678Y",
+            "contactNumber": "+91-9876123457"
+          },
+          {
+            "name": "Meera Joshi",
+            "designation": "Trustee",
+            "aadhaarNumber": "678901234567",
+            "panNumber": "ABCDF6789Z",
+            "contactNumber": "+91-9876123458"
+          },
+          {
+            "name": "Vikram Singh",
+            "designation": "Director",
+            "aadhaarNumber": "789012345678",
+            "panNumber": "ABCDF7890A",
+            "contactNumber": "+91-9876123459"
+          }
+        ],
+        "shortdescription": "Pragati Seva Trust is dedicated to providing healthcare assistance and promoting environmental sustainability across India.",
+        "description": "Pragati Seva Trust focuses on healthcare awareness, medical aid, and environmental conservation programs. Our initiatives include free medical camps, tree plantation drives, and rural health outreach programs to build a healthier and greener future.",
+        "goals": ["Provide healthcare support to 500,000 individuals", "Plant 1 million trees nationwide", "Organize 1,000 health awareness programs"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/pragatisevatrust",
+          "twitter": "https://twitter.com/pragatiseva",
+          "instagram": "https://instagram.com/pragatisevatrust",
+          "linkedin": "https://linkedin.com/company/pragatisevatrust"
+        },
+        "achievements": ["Organized 500+ free medical camps", "Planted over 200,000 trees"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",  
+        "name": "Sparsh Foundation",
+        "type": "Section 8 Company",
+        "registrationNumber": "NGO-2025-91567",
+        "NGOregistrationNumber": "IND-SEC8-667788",
+        "establishedYear": 2025,
+        "categories": ["Child Welfare", "Education"],
+        "contactDetails": {
+          "email": "contact@sparshfoundation.org",
+          "phone": "+91-9876012345",
+          "website": "https://sparshfoundation.org"
+        },
+        "address": {
+          "street": "22 Harmony Street",
+          "city": "Pune",
+          "state": "Maharashtra",
+          "country": "India",
+          "postalCode": "411001"
+        },
+        "panNumber": "LMNOP1234Y",
+        "twelveARegNumber": "12A-IND-998877",
+        "eightyGRegNumber": "80G-IND-445566",
+        "fcraNumber": "FCRA-IND-55667",
+        "gstin": "GSTIN6677889900",
+        "bankDetails": {
+          "accountNumber": "556677889900",
+          "bankName": "HDFC Bank",
+          "ifscCode": "HDFC0001122",
+          "branchAddress": "HDFC Main Branch, Pune"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "443322110099",
+          "bankName": "Axis Bank",
+          "ifscCode": "AXIS0003344",
+          "branchAddress": "Axis International Branch, Pune"
+        },
+        "boardMembers": [
+          {
+            "name": "Rajesh Iyer",
+            "designation": "Founder",
+            "aadhaarNumber": "901234567890",
+            "panNumber": "LMNOP5678Z",
+            "contactNumber": "+91-9876012346"
+          },
+          {
+            "name": "Anita Deshmukh",
+            "designation": "Trustee",
+            "aadhaarNumber": "789012345678",
+            "panNumber": "LMNOP6789A",
+            "contactNumber": "+91-9876012347"
+          },
+          {
+            "name": "Suresh Nair",
+            "designation": "Director",
+            "aadhaarNumber": "678901234567",
+            "panNumber": "LMNOP7890B",
+            "contactNumber": "+91-9876012348"
+          }
+        ],
+        "shortdescription": "Sparsh Foundation is committed to providing education and care for underprivileged children to build a better future.",
+        "description": "Sparsh Foundation runs educational programs, shelters for orphans, and child nutrition initiatives. We aim to ensure that every child gets access to quality education, healthcare, and opportunities for a brighter future.",
+        "goals": ["Educate 100,000 underprivileged children", "Provide nutrition to 50,000 children", "Establish 200 community learning centers"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/sparshfoundation",
+          "twitter": "https://twitter.com/sparshfoundation",
+          "instagram": "https://instagram.com/sparshfoundation",
+          "linkedin": "https://linkedin.com/company/sparshfoundation"
+        },
+        "achievements": ["Provided education to 50,000 children", "Built 100+ community learning centers"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",  
+        "name": "Aarohan Welfare Society",
+        "type": "Society",
+        "registrationNumber": "NGO-2025-92784",
+        "NGOregistrationNumber": "IND-SOCIETY-556677",
+        "establishedYear": 2025,
+        "categories": ["Women Empowerment", "Education"],
+        "contactDetails": {
+          "email": "info@aarohanwelfare.org",
+          "phone": "+91-9876543210",
+          "website": "https://aarohanwelfare.org"
+        },
+        "address": {
+          "street": "10 Upliftment Road",
+          "city": "New Delhi",
+          "state": "Delhi",
+          "country": "India",
+          "postalCode": "110001"
+        },
+        "panNumber": "QRSTU1234P",
+        "twelveARegNumber": "12A-IND-334455",
+        "eightyGRegNumber": "80G-IND-778899",
+        "fcraNumber": "FCRA-IND-990011",
+        "gstin": "GSTIN1122334455",
+        "bankDetails": {
+          "accountNumber": "998877665544",
+          "bankName": "Punjab National Bank",
+          "ifscCode": "PNB0005566",
+          "branchAddress": "PNB Main Branch, New Delhi"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "667788990011",
+          "bankName": "Kotak Mahindra Bank",
+          "ifscCode": "KKBK0001234",
+          "branchAddress": "Kotak International Branch, New Delhi"
+        },
+        "boardMembers": [
+          {
+            "name": "Priya Sharma",
+            "designation": "Founder",
+            "aadhaarNumber": "123456789012",
+            "panNumber": "QRSTU5678Q",
+            "contactNumber": "+91-9876543211"
+          },
+          {
+            "name": "Rahul Mehta",
+            "designation": "Trustee",
+            "aadhaarNumber": "234567890123",
+            "panNumber": "QRSTU6789R",
+            "contactNumber": "+91-9876543212"
+          },
+          {
+            "name": "Sunita Verma",
+            "designation": "Director",
+            "aadhaarNumber": "345678901234",
+            "panNumber": "QRSTU7890S",
+            "contactNumber": "+91-9876543213"
+          }
+        ],
+        "shortdescription": "Aarohan Welfare Society is dedicated to empowering women through education and skill development initiatives.",
+        "description": "Aarohan Welfare Society focuses on creating opportunities for women in underprivileged communities by providing vocational training, financial literacy programs, and access to quality education. Our goal is to foster independence and self-reliance among women across India.",
+        "goals": ["Train 50,000 women in vocational skills", "Provide scholarships to 10,000 girls", "Set up 500 self-help groups"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/aarohanwelfare",
+          "twitter": "https://twitter.com/aarohanwelfare",
+          "instagram": "https://instagram.com/aarohanwelfare",
+          "linkedin": "https://linkedin.com/company/aarohanwelfare"
+        },
+        "achievements": ["Trained 25,000+ women in vocational skills", "Provided education support to 5,000 girls"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",    
+        "name": "Nirmaan Seva Trust",
+        "type": "Trust",
+        "registrationNumber": "NGO-2025-93821",
+        "NGOregistrationNumber": "IND-TRUST-778899",
+        "establishedYear": 2025,
+        "categories": ["Healthcare", "Environment"],
+        "contactDetails": {
+          "email": "contact@nirmaanseva.org",
+          "phone": "+91-9988776655",
+          "website": "https://nirmaanseva.org"
+        },
+        "address": {
+          "street": "45 Green Avenue",
+          "city": "Bangalore",
+          "state": "Karnataka",
+          "country": "India",
+          "postalCode": "560001"
+        },
+        "panNumber": "ABCDE1234F",
+        "twelveARegNumber": "12A-IND-556677",
+        "eightyGRegNumber": "80G-IND-990011",
+        "fcraNumber": "FCRA-IND-112233",
+        "gstin": "GSTIN9988776655",
+        "bankDetails": {
+          "accountNumber": "112233445566",
+          "bankName": "ICICI Bank",
+          "ifscCode": "ICIC0007788",
+          "branchAddress": "ICICI Main Branch, Bangalore"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "665544332211",
+          "bankName": "State Bank of India",
+          "ifscCode": "SBIN0005544",
+          "branchAddress": "SBI International Branch, Bangalore"
+        },
+        "boardMembers": [
+          {
+            "name": "Vikram Singh",
+            "designation": "Founder",
+            "aadhaarNumber": "567890123456",
+            "panNumber": "ABCDE5678G",
+            "contactNumber": "+91-9988776656"
+          },
+          {
+            "name": "Meera Joshi",
+            "designation": "Trustee",
+            "aadhaarNumber": "678901234567",
+            "panNumber": "ABCDE6789H",
+            "contactNumber": "+91-9988776657"
+          },
+          {
+            "name": "Ravi Shankar",
+            "designation": "Director",
+            "aadhaarNumber": "789012345678",
+            "panNumber": "ABCDE7890I",
+            "contactNumber": "+91-9988776658"
+          }
+        ],
+        "shortdescription": "Nirmaan Seva Trust is dedicated to providing quality healthcare and promoting environmental sustainability in India.",
+        "description": "Our organization works towards improving public healthcare through free medical camps, awareness programs, and clean water initiatives. We also run projects to combat climate change, plant trees, and promote waste management solutions.",
+        "goals": ["Set up 100 free medical camps", "Plant 500,000 trees", "Provide clean drinking water to 50,000 families"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/nirmaanseva",
+          "twitter": "https://twitter.com/nirmaanseva",
+          "instagram": "https://instagram.com/nirmaanseva",
+          "linkedin": "https://linkedin.com/company/nirmaanseva"
+        },
+        "achievements": ["Planted over 200,000 trees", "Provided free healthcare to 10,000+ people"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",    
+        "name": "Sarthak Foundation",
+        "type": "Section 8 Company",
+        "registrationNumber": "NGO-2025-94567",
+        "NGOregistrationNumber": "IND-SEC8-334455",
+        "establishedYear": 2025,
+        "categories": ["Child Welfare", "Education"],
+        "contactDetails": {
+          "email": "support@sarthakfoundation.org",
+          "phone": "+91-8765432109",
+          "website": "https://sarthakfoundation.org"
+        },
+        "address": {
+          "street": "22 Harmony Lane",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "country": "India",
+          "postalCode": "400001"
+        },
+        "panNumber": "LMNOP1234J",
+        "twelveARegNumber": "12A-IND-778899",
+        "eightyGRegNumber": "80G-IND-112233",
+        "fcraNumber": "FCRA-IND-445566",
+        "gstin": "GSTIN4455667788",
+        "bankDetails": {
+          "accountNumber": "223344556677",
+          "bankName": "Axis Bank",
+          "ifscCode": "AXIS0009988",
+          "branchAddress": "Axis Bank Corporate Branch, Mumbai"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "778899001122",
+          "bankName": "HDFC Bank",
+          "ifscCode": "HDFC0005544",
+          "branchAddress": "HDFC International Branch, Mumbai"
+        },
+        "boardMembers": [
+          {
+            "name": "Arun Kumar",
+            "designation": "Founder",
+            "aadhaarNumber": "456789012345",
+            "panNumber": "LMNOP5678K",
+            "contactNumber": "+91-8765432108"
+          },
+          {
+            "name": "Sanya Mehta",
+            "designation": "Director",
+            "aadhaarNumber": "567890123456",
+            "panNumber": "LMNOP6789L",
+            "contactNumber": "+91-8765432107"
+          },
+          {
+            "name": "Rohit Das",
+            "designation": "Trustee",
+            "aadhaarNumber": "678901234567",
+            "panNumber": "LMNOP7890M",
+            "contactNumber": "+91-8765432106"
+          }
+        ],
+        "shortdescription": "Sarthak Foundation is committed to improving the lives of underprivileged children through education and holistic development.",
+        "description": "We work with children in marginalized communities, offering free education, nutrition, and life skills training to help them build a brighter future. Our focus is on making quality education accessible to every child, regardless of economic background.",
+        "goals": ["Educate 100,000 children by 2030", "Set up 200 learning centers", "Provide scholarships to 5,000 students"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/sarthakfoundation",
+          "twitter": "https://twitter.com/sarthakfoundation",
+          "instagram": "https://instagram.com/sarthakfoundation",
+          "linkedin": "https://linkedin.com/company/sarthakfoundation"
+        },
+        "achievements": ["Provided education to 50,000+ children", "Distributed 100,000 meals to underprivileged kids"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",  
+        "name": "Ujjwal Bharat Foundation",
+        "type": "Society",
+        "registrationNumber": "NGO-2025-98234",
+        "NGOregistrationNumber": "IND-SOCIETY-556677",
+        "establishedYear": 2025,
+        "categories": ["Women Empowerment", "Healthcare"],
+        "contactDetails": {
+          "email": "info@ujjwalbharat.org",
+          "phone": "+91-9876543210",
+          "website": "https://ujjwalbharat.org"
+        },
+        "address": {
+          "street": "12 Sunrise Road",
+          "city": "New Delhi",
+          "state": "Delhi",
+          "country": "India",
+          "postalCode": "110001"
+        },
+        "panNumber": "QRSTU1234Z",
+        "twelveARegNumber": "12A-IND-334455",
+        "eightyGRegNumber": "80G-IND-667788",
+        "fcraNumber": "FCRA-IND-889900",
+        "gstin": "GSTIN1122334455",
+        "bankDetails": {
+          "accountNumber": "334455667788",
+          "bankName": "Punjab National Bank",
+          "ifscCode": "PNB0001234",
+          "branchAddress": "PNB Main Branch, New Delhi"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "998877665544",
+          "bankName": "Canara Bank",
+          "ifscCode": "CNRB0009988",
+          "branchAddress": "Canara International Branch, New Delhi"
+        },
+        "boardMembers": [
+          {
+            "name": "Ananya Sharma",
+            "designation": "Founder",
+            "aadhaarNumber": "123456789012",
+            "panNumber": "QRSTU5678Y",
+            "contactNumber": "+91-9876543211"
+          },
+          {
+            "name": "Vikash Gupta",
+            "designation": "President",
+            "aadhaarNumber": "234567890123",
+            "panNumber": "QRSTU6789X",
+            "contactNumber": "+91-9876543212"
+          },
+          {
+            "name": "Rekha Mehta",
+            "designation": "Secretary",
+            "aadhaarNumber": "345678901234",
+            "panNumber": "QRSTU7890W",
+            "contactNumber": "+91-9876543213"
+          }
+        ],
+        "shortdescription": "Ujjwal Bharat Foundation works towards empowering women and improving healthcare access for underprivileged communities.",
+        "description": "Our mission is to provide vocational training and financial independence to women while ensuring better healthcare services in rural and urban areas. We run skill development programs, health checkup camps, and awareness initiatives to create a self-reliant society.",
+        "goals": ["Train 50,000 women in vocational skills", "Set up 30 mobile health clinics", "Provide medical aid to 1 lakh people"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/ujjwalbharat",
+          "twitter": "https://twitter.com/ujjwalbharat",
+          "instagram": "https://instagram.com/ujjwalbharat",
+          "linkedin": "https://linkedin.com/company/ujjwalbharat"
+        },
+        "achievements": ["Empowered 20,000 women with financial literacy", "Provided free healthcare to 50,000+ people"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",
+        "name": "Nayi Soch Foundation",
+        "type": "Trust",
+        "registrationNumber": "NGO-2025-67543",
+        "NGOregistrationNumber": "IND-TRUST-778899",
+        "establishedYear": 2025,
+        "categories": ["Education", "Environment"],
+        "contactDetails": {
+          "email": "contact@nayisoch.org",
+          "phone": "+91-9123456789",
+          "website": "https://nayisoch.org"
+        },
+        "address": {
+          "street": "45 Green Avenue",
+          "city": "Jaipur",
+          "state": "Rajasthan",
+          "country": "India",
+          "postalCode": "302001"
+        },
+        "panNumber": "ABCDE5678P",
+        "twelveARegNumber": "12A-IND-556677",
+        "eightyGRegNumber": "80G-IND-998877",
+        "fcraNumber": "FCRA-IND-112233",
+        "gstin": "GSTIN5566778899",
+        "bankDetails": {
+          "accountNumber": "998877665544",
+          "bankName": "State Bank of India",
+          "ifscCode": "SBIN0001122",
+          "branchAddress": "SBI Main Branch, Jaipur"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "776655443322",
+          "bankName": "Bank of Baroda",
+          "ifscCode": "BARB0003344",
+          "branchAddress": "BOB International Branch, Jaipur"
+        },
+        "boardMembers": [
+          {
+            "name": "Rajesh Verma",
+            "designation": "Founder",
+            "aadhaarNumber": "567890123456",
+            "panNumber": "ABCDE7890Q",
+            "contactNumber": "+91-9123456788"
+          },
+          {
+            "name": "Meenal Kapoor",
+            "designation": "Co-Founder",
+            "aadhaarNumber": "678901234567",
+            "panNumber": "ABCDE8901R",
+            "contactNumber": "+91-9123456787"
+          },
+          {
+            "name": "Kunal Bansal",
+            "designation": "Treasurer",
+            "aadhaarNumber": "789012345678",
+            "panNumber": "ABCDE9012S",
+            "contactNumber": "+91-9123456786"
+          }
+        ],
+        "shortdescription": "Nayi Soch Foundation is dedicated to transforming education and promoting environmental sustainability.",
+        "description": "Our foundation works towards providing quality education to underprivileged children while advocating for eco-friendly initiatives. We focus on digital learning, tree plantation drives, and community awareness programs to foster a better future.",
+        "goals": ["Provide e-learning access to 1 lakh students", "Plant 1 million trees by 2030", "Set up 100+ eco-friendly learning centers"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/nayisoch",
+          "twitter": "https://twitter.com/nayisoch",
+          "instagram": "https://instagram.com/nayisoch",
+          "linkedin": "https://linkedin.com/company/nayisoch"
+        },
+        "achievements": ["Educated 10,000+ children", "Planted 50,000 trees in rural areas"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+      {
+        "ngo_card_img": "https://example.com/ngo-image.jpg",  
+        "name": "Navjyoti Kalyan Sanstha",
+        "type": "Trust",
+        "registrationNumber": "NGO-2025-67890",
+        "NGOregistrationNumber": "IND-TRUST-556677",
+        "establishedYear": 2025,
+        "categories": ["Healthcare", "Environment"],
+        "contactDetails": {
+          "email": "info@navjyotikalyan.org",
+          "phone": "+91-9876543201",
+          "website": "https://navjyotikalyan.org"
+        },
+        "address": {
+          "street": "56 Greenway Road",
+          "city": "Bhopal",
+          "state": "Madhya Pradesh",
+          "country": "India",
+          "postalCode": "462001"
+        },
+        "panNumber": "UVWXY1234A",
+        "twelveARegNumber": "12A-IND-112233",
+        "eightyGRegNumber": "80G-IND-667788",
+        "fcraNumber": "FCRA-IND-990011",
+        "gstin": "GSTIN4455667788",
+        "bankDetails": {
+          "accountNumber": "223344556677",
+          "bankName": "State Bank of India",
+          "ifscCode": "SBI0009988",
+          "branchAddress": "SBI Main Branch, Bhopal"
+        },
+        "fcraBankDetails": {
+          "accountNumber": "556677889900",
+          "bankName": "Bank of Baroda",
+          "ifscCode": "BOB0001122",
+          "branchAddress": "BOB International Branch, Bhopal"
+        },
+        "boardMembers": [
+          {
+            "name": "Rajeev Tandon",
+            "designation": "Founder",
+            "aadhaarNumber": "987654321012",
+            "panNumber": "UVWXY5678B",
+            "contactNumber": "+91-9876543202"
+          },
+          {
+            "name": "Anita Deshmukh",
+            "designation": "Treasurer",
+            "aadhaarNumber": "876543210987",
+            "panNumber": "UVWXY6789C",
+            "contactNumber": "+91-9876543203"
+          },
+          {
+            "name": "Amitabh Joshi",
+            "designation": "Secretary",
+            "aadhaarNumber": "765432109876",
+            "panNumber": "UVWXY7890D",
+            "contactNumber": "+91-9876543204"
+          }
+        ],
+        "shortdescription": "Navjyoti Kalyan Sanstha works towards improving healthcare and environmental sustainability for a better tomorrow.",
+        "description": "We focus on medical aid for underprivileged communities, run free health check-up camps, promote afforestation, and work on sustainable waste management projects to protect the environment.",
+        "goals": ["Plant 1 million trees", "Provide healthcare services to 500,000 people", "Reduce plastic waste by 30% in our operational areas"],
+        "documents": {
+          "registrationCertificate": "https://example.com/docs/registration.pdf",
+          "panCard": "https://example.com/docs/pancard.pdf",
+          "twelveACertificate": "https://example.com/docs/12A.pdf",
+          "eightyGCertificate": "https://example.com/docs/80G.pdf",
+          "bankStatement": "https://example.com/docs/bankstatement.pdf",
+          "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+        },
+        "socialMedia": {
+          "facebook": "https://facebook.com/navjyotikalyan",
+          "twitter": "https://twitter.com/navjyotikalyan",
+          "instagram": "https://instagram.com/navjyotikalyan",
+          "linkedin": "https://linkedin.com/company/navjyotikalyan"
+        },
+        "achievements": ["Planted 500,000 trees", "Organized 200+ free health check-up camps"],
+        "images": {
+          "logo": "https://example.com/ngo-logo.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "activeStatus": true
+      },
+
+     {
+  "ngo_card_img": "https://example.com/ngo-image.jpg",
+  "name": "Navjyoti Kalyan Sanstha",
+  "type": "Trust",
+  "registrationNumber": "NGO-2025-67890",
+  "NGOregistrationNumber": "IND-TRUST-556677",
+  "establishedYear": 2025,
+  "categories": ["Healthcare", "Environment"],
+  "contactDetails": {
+    "email": "info@navjyotikalyan.org",
+    "phone": "+91-9876543201",
+    "website": "https://navjyotikalyan.org"
+  },
+  "address": {
+    "street": "56 Greenway Road",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "postalCode": "462001"
+  },
+  "panNumber": "UVWXY1234A",
+  "twelveARegNumber": "12A-IND-112233",
+  "eightyGRegNumber": "80G-IND-667788",
+  "fcraNumber": "FCRA-IND-990011",
+  "gstin": "GSTIN4455667788",
+  "bankDetails": {
+    "accountNumber": "223344556677",
+    "bankName": "State Bank of India",
+    "ifscCode": "SBI0009988",
+    "branchAddress": "SBI Main Branch, Bhopal"
+  },
+  "fcraBankDetails": {
+    "accountNumber": "556677889900",
+    "bankName": "Bank of Baroda",
+    "ifscCode": "BOB0001122",
+    "branchAddress": "BOB International Branch, Bhopal"
+  },
+  "boardMembers": [
+    {
+      "name": "Rajeev Tandon",
+      "designation": "Founder",
+      "aadhaarNumber": "987654321012",
+      "panNumber": "UVWXY5678B",
+      "contactNumber": "+91-9876543202"
+    },
+    {
+      "name": "Anita Deshmukh",
+      "designation": "Treasurer",
+      "aadhaarNumber": "876543210987",
+      "panNumber": "UVWXY6789C",
+      "contactNumber": "+91-9876543203"
+    },
+    {
+      "name": "Amitabh Joshi",
+      "designation": "Secretary",
+      "aadhaarNumber": "765432109876",
+      "panNumber": "UVWXY7890D",
+      "contactNumber": "+91-9876543204"
+    }
+  ],
+  "shortdescription": "Navjyoti Kalyan Sanstha works towards improving healthcare and environmental sustainability for a better tomorrow.",
+  "description": "We focus on medical aid for underprivileged communities, run free health check-up camps, promote afforestation, and work on sustainable waste management projects to protect the environment.",
+  "goals": ["Plant 1 million trees", "Provide healthcare services to 500,000 people", "Reduce plastic waste by 30% in our operational areas"],
+  "documents": {
+    "registrationCertificate": "https://example.com/docs/registration.pdf",
+    "panCard": "https://example.com/docs/pancard.pdf",
+    "twelveACertificate": "https://example.com/docs/12A.pdf",
+    "eightyGCertificate": "https://example.com/docs/80G.pdf",
+    "bankStatement": "https://example.com/docs/bankstatement.pdf",
+    "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+  },
+  "socialMedia": {
+    "facebook": "https://facebook.com/navjyotikalyan",
+    "twitter": "https://twitter.com/navjyotikalyan",
+    "instagram": "https://instagram.com/navjyotikalyan",
+    "linkedin": "https://linkedin.com/company/navjyotikalyan"
+  },
+  "achievements": ["Planted 500,000 trees", "Organized 200+ free health check-up camps"],
+  "images": {
+    "logo": "https://example.com/ngo-logo.jpg",
+    "gallery": [
+      "https://example.com/gallery1.jpg",
+      "https://example.com/gallery2.jpg"
+    ]
+  },
+  "activeStatus": true
+},
+
+{
+  "ngo_card_img": "https://example.com/ngo-image.jpg",    
+  "name": "Swasthya Vikas Foundation",
+  "type": "Society",
+  "registrationNumber": "NGO-2025-45678",
+  "NGOregistrationNumber": "IND-SOCIETY-334455",
+  "establishedYear": 2025,
+  "categories": ["Healthcare", "Women Empowerment"],
+  "contactDetails": {
+    "email": "contact@swasthyavikas.org",
+    "phone": "+91-9876543222",
+    "website": "https://swasthyavikas.org"
+  },
+  "address": {
+    "street": "45 Wellness Road",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "postalCode": "302001"
+  },
+  "panNumber": "LMNOP1234K",
+  "twelveARegNumber": "12A-IND-445566",
+  "eightyGRegNumber": "80G-IND-998877",
+  "fcraNumber": "FCRA-IND-667788",
+  "gstin": "GSTIN1234567890",
+  "bankDetails": {
+    "accountNumber": "998877665544",
+    "bankName": "Punjab National Bank",
+    "ifscCode": "PNB0004455",
+    "branchAddress": "PNB Main Branch, Jaipur"
+  },
+  "fcraBankDetails": {
+    "accountNumber": "554433221100",
+    "bankName": "Axis Bank",
+    "ifscCode": "AXIS0009988",
+    "branchAddress": "Axis International Branch, Jaipur"
+  },
+  "boardMembers": [
+    {
+      "name": "Dr. Ramesh Mehta",
+      "designation": "Founder",
+      "aadhaarNumber": "876543219876",
+      "panNumber": "LMNOP5678K",
+      "contactNumber": "+91-9876543233"
+    },
+    {
+      "name": "Suman Patel",
+      "designation": "Treasurer",
+      "aadhaarNumber": "765432198765",
+      "panNumber": "LMNOP6789L",
+      "contactNumber": "+91-9876543244"
+    },
+    {
+      "name": "Anjali Verma",
+      "designation": "Secretary",
+      "aadhaarNumber": "654321987654",
+      "panNumber": "LMNOP7890M",
+      "contactNumber": "+91-9876543255"
+    }
+  ],
+  "shortdescription": "Swasthya Vikas Foundation is dedicated to providing quality healthcare and empowering women through medical aid and awareness programs.",
+  "description": "We conduct free health check-up camps, offer maternal healthcare support, and provide self-defense and skill-based training for women to enhance their independence and well-being.",
+  "goals": ["Provide healthcare to 200,000 women and children", "Train 50,000 women in self-defense", "Build 20 community health centers"],
+  "documents": {
+    "registrationCertificate": "https://example.com/docs/registration.pdf",
+    "panCard": "https://example.com/docs/pancard.pdf",
+    "twelveACertificate": "https://example.com/docs/12A.pdf",
+    "eightyGCertificate": "https://example.com/docs/80G.pdf",
+    "bankStatement": "https://example.com/docs/bankstatement.pdf",
+    "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+  },
+  "socialMedia": {
+    "facebook": "https://facebook.com/swasthyavikas",
+    "twitter": "https://twitter.com/swasthyavikas",
+    "instagram": "https://instagram.com/swasthyavikas",
+    "linkedin": "https://linkedin.com/company/swasthyavikas"
+  },
+  "achievements": ["Organized 500+ free medical camps", "Empowered 25,000 women with self-defense training"],
+  "images": {
+    "logo": "https://example.com/ngo-logo.jpg",
+    "gallery": [
+      "https://example.com/gallery1.jpg",
+      "https://example.com/gallery2.jpg"
+    ]
+  },
+  "activeStatus": true
+},
+
+{
+  "ngo_card_img": "https://example.com/ngo-image.jpg",   
+  "name": "Green Future Foundation",
+  "type": "Trust",
+  "registrationNumber": "NGO-2025-56789",
+  "NGOregistrationNumber": "IND-TRUST-556677",
+  "establishedYear": 2025,
+  "categories": ["Environment", "Animal Welfare"],
+  "contactDetails": {
+    "email": "info@greenfuturefoundation.org",
+    "phone": "+91-9876543211",
+    "website": "https://greenfuturefoundation.org"
+  },
+  "address": {
+    "street": "101 Eco Lane",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "country": "India",
+    "postalCode": "411001"
+  },
+  "panNumber": "QWERT1234Z",
+  "twelveARegNumber": "12A-IND-112233",
+  "eightyGRegNumber": "80G-IND-445566",
+  "fcraNumber": "FCRA-IND-223344",
+  "gstin": "GSTIN5678901234",
+  "bankDetails": {
+    "accountNumber": "998877112233",
+    "bankName": "State Bank of India",
+    "ifscCode": "SBIN0003344",
+    "branchAddress": "SBI Main Branch, Pune"
+  },
+  "fcraBankDetails": {
+    "accountNumber": "665544332211",
+    "bankName": "Bank of Baroda",
+    "ifscCode": "BARB0006677",
+    "branchAddress": "BOB International Branch, Pune"
+  },
+  "boardMembers": [
+    {
+      "name": "Rajesh Kumar",
+      "designation": "Founder",
+      "aadhaarNumber": "901234567890",
+      "panNumber": "QWERT5678X",
+      "contactNumber": "+91-9876543222"
+    },
+    {
+      "name": "Neha Sharma",
+      "designation": "Treasurer",
+      "aadhaarNumber": "812345678901",
+      "panNumber": "QWERT6789Y",
+      "contactNumber": "+91-9876543233"
+    },
+    {
+      "name": "Amit Verma",
+      "designation": "Secretary",
+      "aadhaarNumber": "723456789012",
+      "panNumber": "QWERT7890Z",
+      "contactNumber": "+91-9876543244"
+    }
+  ],
+  "shortdescription": "Green Future Foundation focuses on environmental conservation, afforestation, and animal welfare initiatives.",
+  "description": "Our organization works to combat climate change through tree plantation drives, clean energy programs, and wildlife conservation efforts. We also rescue and rehabilitate stray animals and provide shelter.",
+  "goals": ["Plant 1 million trees", "Reduce plastic waste in 100 cities", "Rescue and rehabilitate 50,000 animals"],
+  "documents": {
+    "registrationCertificate": "https://example.com/docs/registration.pdf",
+    "panCard": "https://example.com/docs/pancard.pdf",
+    "twelveACertificate": "https://example.com/docs/12A.pdf",
+    "eightyGCertificate": "https://example.com/docs/80G.pdf",
+    "bankStatement": "https://example.com/docs/bankstatement.pdf",
+    "moaAoa": "https://example.com/docs/moa_aoa.pdf"
+  },
+  "socialMedia": {
+    "facebook": "https://facebook.com/greenfuturefoundation",
+    "twitter": "https://twitter.com/greenfuturefoundation",
+    "instagram": "https://instagram.com/greenfuturefoundation",
+    "linkedin": "https://linkedin.com/company/greenfuturefoundation"
+  },
+  "achievements": ["Planted 500,000 trees", "Reduced plastic waste by 30% in 50 cities"],
+  "images": {
+    "logo": "https://example.com/ngo-logo.jpg",
+    "gallery": [
+      "https://example.com/gallery1.jpg",
+      "https://example.com/gallery2.jpg"
+    ]
+  },
+  "activeStatus": true
+}
+]

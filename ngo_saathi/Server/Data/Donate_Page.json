@@ -1,0 +1,421 @@
+[
+    {
+        "ngoId": "660af2c7e4b0d632f8a5e987",  
+        "registrationNumber": "NGO-2025-98765",
+        "isActive": true,
+        "donateCardID":"DC-NGO--267133-8501",
+        "donation_card": {
+          "Image_URL": "https://example.com/donation-image.jpg",
+          "NGO_Name": "Sewa Foundation",
+          "Description": "Sewa Foundation is dedicated to providing essential healthcare services to underprivileged communities across India. Your generous donation will help us set up medical camps, distribute medicines, and offer free treatments to those in need.",
+          "Category": "Healthcare",
+          "Target_Amount": 500000,
+          "Raised_Amount": 120000,
+          "Donation_Link": "https://example.com/donate-now",
+          "Contact": {
+            "Email": "contact@sewafoundation.org",
+            "Phone": "+91 9876543210"
+          },
+          "Created_At": "2025-04-02T00:00:00.000Z"
+        }
+      },
+
+      {
+        "ngoId": "65a4b1234cde5678f9012345",    
+        "registrationNumber": "NGO-2025-12345",
+        "isActive": true,
+        "donateCardID": "DC-NGO--267134-8502",
+        "donation_card": {
+          "Image_URL": "https://example.com/donation-card.jpg",
+          "NGO_Name": "Indian Welfare Foundation",
+          "Description": "Support our mission to provide free medical camps and educational aid to underprivileged communities in India. Your donation helps in funding healthcare, scholarships, and skill development programs.",
+          "Category": "Healthcare & Education",
+          "Target_Amount": 500000,
+          "Raised_Amount": 125000,
+          "Donation_Link": "https://indianwelfare.org/donate",
+          "Contact": {
+            "Email": "contact@indianwelfare.org",
+            "Phone": "+91-9876543210"
+          },
+          "Created_At": "2025-04-01T12:00:00.000Z"
+        }
+      },
+
+      {
+        "ngoId": "65a4b2c34d5e678901234567",    
+        "registrationNumber": "NGO-2025-65432",
+        "isActive": true,
+        "donateCardID": "DC-NGO--267135-8503",
+        "donation_card": {
+          "Image_URL": "https://example.com/donation-card.jpg",
+          "NGO_Name": "Helping Hands Foundation",
+          "Description": "Support our mission to empower women and provide education to underprivileged children. Your donation will help us offer skill training, scholarships, and essential resources.",
+          "Category": "Women Empowerment & Child Welfare",
+          "Target_Amount": 500000,
+          "Raised_Amount": 125000,
+          "Donation_Link": "https://helpinghands.org/donate",
+          "Contact": {
+            "Email": "support@helpinghands.org",
+            "Phone": "+91-8765432109"
+          },
+          "Created_At": "2025-04-01T00:00:00.000Z"
+        }
+      },
+
+      {
+        "ngoId": "660a1b2c3d4e5f6789012345",    
+        "registrationNumber": "NGO-2025-78902",
+        "isActive": true,
+        "donateCardID": "DC-NGO--267136-8504",
+        "donation_card": {
+          "Image_URL": "https://example.com/ngo-image.jpg",
+          "NGO_Name": "Bright Future Foundation",
+          "Description": "Support our mission to plant 1 million trees and provide shelter to rescued animals. Your contribution helps us restore nature and protect wildlife.",
+          "Category": "Environment & Animal Welfare",
+          "Target_Amount": 5000000,
+          "Raised_Amount": 1250000,
+          "Donation_Link": "https://brightfuture.org/donate",
+          "Contact": {
+            "Email": "info@brightfuture.org",
+            "Phone": "+91-7654321098"
+          },
+          "Created_At": "2025-03-30T00:00:00.000Z"
+        }
+      },
+
+      
+      {
+          "ngoId": "65f4b9c7cfae4b0012d5a678",        
+          "registrationNumber": "NGO-2025-78945",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267137-8505",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation-healthcamp.jpg",
+            "NGO_Name": "Hope and Care Foundation",
+            "Description": "Help us provide free medical check-ups and medicines to underprivileged communities through our health camps.",
+            "Category": "Healthcare",
+            "Target_Amount": 500000,
+            "Raised_Amount": 120000,
+            "Donation_Link": "https://hopeandcare.org/donate-healthcamp",
+            "Contact": {
+              "Email": "contact@hopeandcare.org",
+              "Phone": "+91-9123456789"
+            },
+            "Created_At": "2025-04-01T00:00:00Z"
+          }
+        },
+
+        {
+          "ngoId": "660abcdef123456789abcdef",    
+          "registrationNumber": "NGO-2025-98565",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267138-8506",
+          "donation_card": {
+            "Image_URL": "https://example.com/ngo-donation-banner.jpg",
+            "NGO_Name": "Udaan Foundation",
+            "Description": "Support Udaan Foundation in empowering women and educating underprivileged children. Your donation helps provide vocational training, educational resources, and financial support to those in need.",
+            "Category": "Education & Women Empowerment",
+            "Target_Amount": 500000,
+            "Raised_Amount": 125000,
+            "Donation_Link": "https://udaanfoundation.org/donate",
+            "Contact": {
+              "Email": "support@udaanfoundation.org",
+              "Phone": "+91-9988776655"
+            },
+            "Created_At": "2025-04-02T00:00:00Z"
+          }
+        },
+
+        {
+          "ngoId": "660a5c1b4f1a2b001c3e4567",    
+          "registrationNumber": "NGO-2025-55432",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267139-8507",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation-healthcamp.jpg",
+            "NGO_Name": "Sankalp Seva Trust",
+            "Description": "Support our initiative to provide free healthcare services to underprivileged communities. Your donation helps us organize health camps and supply essential medicines.",
+            "Category": "Healthcare",
+            "Target_Amount": 500000,
+            "Raised_Amount": 120000,
+            "Donation_Link": "https://sankalpseva.org/donate",
+            "Contact": {
+              "Email": "contact@sankalpseva.org",
+              "Phone": "+91-9876543210"
+            },
+            "Created_At": "2025-04-01T10:00:00Z"
+          }
+        },
+
+        {
+          "ngoId": "65a12345b6c7890123d45678",    
+          "registrationNumber": "NGO-2025-11223",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267140-8508",
+          "donation_card": {
+            "Image_URL": "https://example.com/ngo-image.jpg",
+            "NGO_Name": "Jeevan Jyoti Foundation",
+            "Description": "Support underprivileged children with education, shelter, and healthcare. Help us create a brighter future for them by donating today.",
+            "Category": "Child Welfare & Education",
+            "Target_Amount": 1000000,
+            "Raised_Amount": 250000,
+            "Donation_Link": "https://jeevanjyoti.org/donate",
+            "Contact": {
+              "Email": "info@jeevanjyoti.org",
+              "Phone": "+91-9876541234"
+            },
+            "Created_At": "2025-04-01T12:00:00Z"
+          }
+        },
+
+        {
+          "ngoId": "660d5f3a2f4b3c001e8d5a67",    
+          "registrationNumber": "NGO-2025-77889",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267141-8509",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation/pragati-campaign.jpg",
+            "NGO_Name": "Pragati Foundation",
+            "Description": "Support women's empowerment and healthcare initiatives. Your donation helps provide vocational training, medical aid, and community development programs.",
+            "Category": "Women Empowerment & Healthcare",
+            "Target_Amount": 500000,
+            "Raised_Amount": 125000,
+            "Donation_Link": "https://pragatifoundation.org/donate",
+            "Contact": {
+              "Email": "contact@pragatifoundation.org",
+              "Phone": "+91-8765432190"
+            },
+            "Created_At": "2025-04-03T10:00:00Z"
+          }
+        },
+
+        {
+          "ngoId": "60a7c7b9d4f3e91a3c8b4567",    
+          "registrationNumber": "NGO-2025-99234",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267142-8510",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation-card.jpg",
+            "NGO_Name": "Udaan Welfare Society",
+            "Description": "Support our mission to provide quality education and better living conditions to underprivileged children across India.",
+            "Category": "Education",
+            "Target_Amount": 1000000,
+            "Raised_Amount": 250000,
+            "Donation_Link": "https://udaanwelfare.org/donate",
+            "Contact": {
+              "Email": "support@udaanwelfare.org",
+              "Phone": "+91-9988776655"
+            },
+            "Created_At": "2025-07-01T00:00:00Z"
+          }
+        },
+
+        {
+          "ngoId": "660f1a2b3c4d5e6f7a8b9c0d",  
+          "registrationNumber": "NGO-2025-90321",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267143-8511",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation/pragati-healthcare.jpg",
+            "NGO_Name": "Pragati Seva Trust",
+            "Description": "Support Pragati Seva Trust in providing free medical aid and healthcare services to underprivileged communities across India. Your donation helps us organize health camps, distribute medicines, and save lives.",
+            "Category": "Healthcare",
+            "Target_Amount": 5000000,
+            "Raised_Amount": 1250000,
+            "Donation_Link": "https://pragatisevatrust.org/donate",
+            "Contact": {
+              "Email": "info@pragatisevatrust.org",
+              "Phone": "+91-9876123456"
+            },
+            "Created_At": "2025-04-01T12:00:00.000Z"
+          }
+        },
+
+        {
+          "ngoId": "660b2f9f8c9a3d001f0e1234", 
+          "registrationNumber": "NGO-2025-91567",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267144-8512",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation-banner.jpg",
+            "NGO_Name": "Sparsh Foundation",
+            "Description": "Help us educate 100,000 underprivileged children. Your donation can provide books, stationery, digital learning tools, and scholarships for children in need.",
+            "Category": "Education",
+            "Target_Amount": 5000000,
+            "Raised_Amount": 1250000,
+            "Donation_Link": "https://sparshfoundation.org/donate",
+            "Contact": {
+              "Email": "contact@sparshfoundation.org",
+              "Phone": "+91-9876012345"
+            },
+            "Created_At": "2025-04-03T12:00:00Z"
+          }
+        },
+
+        {
+          "ngoId": "660f1a7b2e9f1a001c3e4b56",    
+          "registrationNumber": "NGO-2025-92784",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267145-8513",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation/women-empowerment-campaign.jpg",
+            "NGO_Name": "Aarohan Welfare Society",
+            "Description": "Support our mission to empower women through education, vocational training, and self-help groups. Your donation helps provide scholarships, skill development programs, and essential resources to uplift underprivileged women.",
+            "Category": "Women Empowerment",
+            "Target_Amount": 500000,
+            "Raised_Amount": 125000,
+            "Donation_Link": "https://aarohanwelfare.org/donate",
+            "Contact": {
+              "Email": "info@aarohanwelfare.org",
+              "Phone": "+91-9876543210"
+            },
+            "Created_At": "2025-06-01T12:00:00.000Z"
+          }
+        },
+
+        {
+          "ngoId": "65f8c1e2b4d1a9b123456789",    
+          "registrationNumber": "NGO-2025-93821",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267146-8514",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation-healthcare.jpg",
+            "NGO_Name": "Nirmaan Seva Trust",
+            "Description": "Support our initiative to provide free medical camps, medicines, and healthcare to underprivileged communities across India.",
+            "Category": "Healthcare",
+            "Target_Amount": 5000000,
+            "Raised_Amount": 1250000,
+            "Donation_Link": "https://nirmaanseva.org/donate",
+            "Contact": {
+              "Email": "contact@nirmaanseva.org",
+              "Phone": "+91-9988776655"
+            },
+            "Created_At": "2025-04-01T00:00:00.000Z"
+          }
+        },
+
+        {
+          "ngoId": "660b2f8f4d9f2e0012345678",    
+          "registrationNumber": "NGO-2025-94567",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267147-8515",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation-card.jpg",
+            "NGO_Name": "Sarthak Foundation",
+            "Description": "Support our mission to provide free education and holistic development opportunities to underprivileged children in marginalized communities.",
+            "Category": "Education",
+            "Target_Amount": 500000,
+            "Raised_Amount": 125000,
+            "Donation_Link": "https://sarthakfoundation.org/donate",
+            "Contact": {
+              "Email": "support@sarthakfoundation.org",
+              "Phone": "+91-8765432109"
+            },
+            "Created_At": "2025-06-01"
+          }
+        },
+
+        {
+          "ngoId": "660f3c28b15c4b001f3d5a60",     
+          "registrationNumber": "NGO-2025-98234",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267148-8516",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation/healthcare-campaign.jpg",
+            "NGO_Name": "Ujjwal Bharat Foundation",
+            "Description": "Help us provide essential healthcare services to underprivileged communities. Your donations will support free medical camps and mobile health clinics.",
+            "Category": "Healthcare",
+            "Target_Amount": 500000,
+            "Raised_Amount": 120000,
+            "Donation_Link": "https://ujjwalbharat.org/donate",
+            "Contact": {
+              "Email": "info@ujjwalbharat.org",
+              "Phone": "+91-9876543210"
+            },
+            "Created_At": "2025-04-10T10:00:00Z"
+          }
+        },
+
+        {
+          "ngoId": "660a1b2c3d4e5f6789012345",
+          "registrationNumber": "NGO-2025-67543",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267149-8517",
+          "donation_card": {
+            "Image_URL": "https://example.com/ngo-donation-card.jpg",
+            "NGO_Name": "Nayi Soch Foundation",
+            "Description": "Support us in providing digital learning tools and eco-friendly initiatives for underprivileged communities. Your contribution helps us build a better future.",
+            "Category": "Education & Environment",
+            "Target_Amount": 5000000,
+            "Raised_Amount": 1250000,
+            "Donation_Link": "https://nayisoch.org/donate",
+            "Contact": {
+              "Email": "contact@nayisoch.org",
+              "Phone": "+91-9123456789"
+            },
+            "Created_At": "2025-04-01T10:00:00Z"
+          }
+        },
+
+        {
+          "ngoId": "660f8a2b12e34b7890123456",  
+          "registrationNumber": "NGO-2025-67890",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267150-8518",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation-card.jpg",
+            "NGO_Name": "Navjyoti Kalyan Sanstha",
+            "Description": "Support our initiative to provide free healthcare and medical aid to underprivileged communities. Your donations will help fund health camps, medical supplies, and treatment for those in need.",
+            "Category": "Healthcare",
+            "Target_Amount": 5000000,
+            "Raised_Amount": 1250000,
+            "Donation_Link": "https://navjyotikalyan.org/donate",
+            "Contact": {
+              "Email": "info@navjyotikalyan.org",
+              "Phone": "+91-9876543201"
+            },
+            "Created_At": "2025-07-01T10:00:00.000Z"
+          }
+        },
+
+        {
+          "ngoId": "661f1a2b3c4d5e6f7g8h9i0j",  
+          "registrationNumber": "NGO-2025-45678",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267151-8519",
+          "donation_card": {
+            "Image_URL": "https://example.com/donation/healthcare-fund.jpg",
+            "NGO_Name": "Swasthya Vikas Foundation",
+            "Description": "Support our mission to provide free healthcare services and empowerment programs for underprivileged women and children.",
+            "Category": "Healthcare",
+            "Target_Amount": 500000,
+            "Raised_Amount": 125000,
+            "Donation_Link": "https://swasthyavikas.org/donate",
+            "Contact": {
+              "Email": "contact@swasthyavikas.org",
+              "Phone": "+91-9876543222"
+            },
+            "Created_At": "2025-06-01T10:00:00Z"
+          }
+        },
+
+        {
+          "registrationNumber": "NGO-2025-56789",
+          "isActive": true,
+          "donateCardID": "DC-NGO--267152-8520",
+          "donation_card": {
+              "Image_URL": "https://example.com/donation-card.jpg",
+              "NGO_Name": "Green Future Foundation",
+              "Description": "Support our afforestation drive to plant 1 million trees and combat climate change.",
+              "Category": "Environment",
+              "Target_Amount": 5000000,
+              "Raised_Amount": 1200000,
+              "Donation_Link": "https://greenfuturefoundation.org/donate",
+              "Contact": {
+                  "Email": "info@greenfuturefoundation.org",
+                  "Phone": "+91-9876543211"
+              },
+              "Created_At": "2025-04-03T12:00:00Z"
+          }
+      }
+]

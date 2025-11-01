@@ -1,0 +1,254 @@
+[
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/941788480/photo/portrait-of-girl-kid-having-mid-day-meal-in-indian-school.jpg?s=612x612&w=0&k=20&c=tdMRbWtA9rtYSE_6EpXpSl5E4d4xdvqK7egdYd_Q_MM=",
+        "user_role": "Marketing Director, Global Brands",
+        "Description": "Their campaign boosted our brand visibility in India significantly.",
+        "user_profile_img": "https://media.istockphoto.com/id/1224097983/photo/social-workers-helping-poor-people-during-lockdown-in-kolkata.jpg?s=612x612&w=0&k=20&c=HQU4S24kKrdn9rQeaQPXUHlFbvqFgFk04bDOMW_ZM-Q=",
+        "user_name": "Rahul Sharma"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1224097983/photo/social-workers-helping-poor-people-during-lockdown-in-kolkata.jpg?s=612x612&w=0&k=20&c=HQU4S24kKrdn9rQeaQPXUHlFbvqFgFk04bDOMW_ZM-Q=",
+        "user_role": "Principal, Sunshine School",
+        "Description": "Their resources improved student performance in rural Maharashtra.",
+        "user_profile_img": "https://media.istockphoto.com/id/1223036866/photo/monks-of-ramakrishna-mission-donating-foods-during-lockdown-period.jpg?s=612x612&w=0&k=20&c=BYMOdUqSaeVoO5vQrjj5cu_d6dplk8rlaiA-RPIMcjk=",
+        "user_name": "Priya Nair"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1223036866/photo/monks-of-ramakrishna-mission-donating-foods-during-lockdown-period.jpg?s=612x612&w=0&k=20&c=BYMOdUqSaeVoO5vQrjj5cu_d6dplk8rlaiA-RPIMcjk=",
+        "user_role": "Healthcare Coordinator, Apollo",
+        "Description": "Mobile clinics enhanced healthcare access in Tamil Nadu.",
+        "user_profile_img": "https://media.istockphoto.com/id/2199330940/photo/female-doctor-is-doing-an-injection-to-young-indian-girl-in-small-village.jpg?s=612x612&w=0&k=20&c=maO6hU2xaWwF2srqame3hGMIYoNgZ2hANbaNjtDeBmI=",
+        "user_name": "Dr. Sanjay Patel"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/2199330940/photo/female-doctor-is-doing-an-injection-to-young-indian-girl-in-small-village.jpg?s=612x612&w=0&k=20&c=maO6hU2xaWwF2srqame3hGMIYoNgZ2hANbaNjtDeBmI=",
+        "user_role": "CSR Manager, Reliance",
+        "Description": "Rural electrification in Gujarat was a huge success.",
+        "user_profile_img": "https://media.istockphoto.com/id/1397942133/photo/a-rural-charity-programme-to-help-poor-sabar-villagers-in-purulia-west-bengal.jpg?s=612x612&w=0&k=20&c=cmXAbBC6x8bjcrvDZc5IScQIQiYGo0m4Ywr4jZvjox4=",
+        "user_name": "Anita Desai"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1397942133/photo/a-rural-charity-programme-to-help-poor-sabar-villagers-in-purulia-west-bengal.jpg?s=612x612&w=0&k=20&c=cmXAbBC6x8bjcrvDZc5IScQIQiYGo0m4Ywr4jZvjox4=",
+        "user_role": "Program Director, Akshaya Patra",
+        "Description": "Mid-day meals reached thousands of students in Karnataka.",
+        "user_profile_img": "https://media.istockphoto.com/id/1397940957/photo/group-of-sabar-tribal-women-with-their-children-present-at-a-charity-camp-in-a-village-of.jpg?s=612x612&w=0&k=20&c=-ULRlOOaFuEiI_8CxZMicoG29eHSNCISzn6oJurKDXI=",
+        "user_name": "Vikram Singh"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1397940957/photo/group-of-sabar-tribal-women-with-their-children-present-at-a-charity-camp-in-a-village-of.jpg?s=612x612&w=0&k=20&c=-ULRlOOaFuEiI_8CxZMicoG29eHSNCISzn6oJurKDXI=",
+        "user_role": "Founder, EcoGreen Solutions",
+        "Description": "Tree plantation in Delhi exceeded our green goals.",
+        "user_profile_img": "https://media.istockphoto.com/id/1397940956/photo/helping-the-poor-tribals-of-a-sabar-village-in-purulia-west-bengal.jpg?s=612x612&w=0&k=20&c=8vALPsQD2iXDVkmGx2WtTIBUDJPO2zHYGIrDFLEPByU=",
+        "user_name": "Neha Gupta"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1397940956/photo/helping-the-poor-tribals-of-a-sabar-village-in-purulia-west-bengal.jpg?s=612x612&w=0&k=20&c=8vALPsQD2iXDVkmGx2WtTIBUDJPO2zHYGIrDFLEPByU=",
+        "user_role": "Head of Operations, Tech Innovate",
+        "Description": "IT training in Bangalore led to high job placements.",
+        "user_profile_img": "https://media.istockphoto.com/id/1254253647/photo/social-workers-helping-poor-people-during-lockdown-in-kolkata.jpg?s=612x612&w=0&k=20&c=YwgzoT9VhAOo_T8dm9dCCU3bC1iapYxESvTY0ymyqdI=",
+        "user_name": "Arjun Reddy"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1254253647/photo/social-workers-helping-poor-people-during-lockdown-in-kolkata.jpg?s=612x612&w=0&k=20&c=YwgzoT9VhAOo_T8dm9dCCU3bC1iapYxESvTY0ymyqdI=",
+        "user_role": "NGO Coordinator, Help India",
+        "Description": "Flood relief in Kerala reached thousands effectively.",
+        "user_profile_img": "https://media.istockphoto.com/id/1254253572/photo/social-workers-helping-poor-people-during-lockdown-in-kolkata.jpg?s=612x612&w=0&k=20&c=TC7GmllBUxZJYw4qgMtI4i686BMgWlfoDWyenJ4B3rI=",
+        "user_name": "Sneha Kapoor"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1254253572/photo/social-workers-helping-poor-people-during-lockdown-in-kolkata.jpg?s=612x612&w=0&k=20&c=TC7GmllBUxZJYw4qgMtI4i686BMgWlfoDWyenJ4B3rI=",
+        "user_role": "Regional Manager, HDFC Bank",
+        "Description": "Financial literacy workshops uplifted rural UP communities.",
+        "user_profile_img": "https://media.istockphoto.com/id/1355768326/photo/a-roadside-free-health-checkup-camp-in-kolkata-during-coronavirus-pandemic-time.jpg?s=1024x1024&w=is&k=20&c=hBxO0a_hOwNutU3ohsE6-wWgXNxmmZeWqZfw8OZzK-o=",
+        "user_name": "Rahul Mehra"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1355768326/photo/a-roadside-free-health-checkup-camp-in-kolkata-during-coronavirus-pandemic-time.jpg?s=1024x1024&w=is&k=20&c=hBxO0a_hOwNutU3ohsE6-wWgXNxmmZeWqZfw8OZzK-o=",
+        "user_role": "Director, Women’s Network",
+        "Description": "Skill training empowered women in Rajasthan.",
+        "user_profile_img": "https://media.istockphoto.com/id/1281125532/photo/women-members-of-a-welfare-association-at-a-charity-event-in-kolkata.jpg?s=612x612&w=0&k=20&c=P1vJezY9S6tUebk8rRN17HT2bkJKaayZbRsEq8fFL5E=",
+        "user_name": "Kavita Nair"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1281125532/photo/women-members-of-a-welfare-association-at-a-charity-event-in-kolkata.jpg?s=612x612&w=0&k=20&c=P1vJezY9S6tUebk8rRN17HT2bkJKaayZbRsEq8fFL5E=",
+        "user_role": "CEO, AgriTech Solutions",
+        "Description": "Sustainable farming techniques boosted Punjab yields.",
+        "user_profile_img": "https://media.istockphoto.com/id/1281125538/photo/organisers-of-a-welfare-association-at-a-cloth-distribution-ceremony-in-kolkata.jpg?s=612x612&w=0&k=20&c=6wCxlO_MVCO84wWqSy_ZtYgDlNXBWi_Afb_naXA3i2A=",
+        "user_name": "Suresh Iyer"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1281125538/photo/organisers-of-a-welfare-association-at-a-cloth-distribution-ceremony-in-kolkata.jpg?s=612x612&w=0&k=20&c=6wCxlO_MVCO84wWqSy_ZtYgDlNXBWi_Afb_naXA3i2A=",
+        "user_role": "Project Lead, Smile Foundation",
+        "Description": "Child nutrition improved in West Bengal.",
+        "user_profile_img": "https://media.istockphoto.com/id/1478487424/photo/ramadan-in-india.jpg?s=612x612&w=0&k=20&c=L7froU8aFJ3tPDh74jF1VTd6OM9YZL8UIOLJMT851ZE=",
+        "user_name": "Pooja Jain"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1478487424/photo/ramadan-in-india.jpg?s=612x612&w=0&k=20&c=L7froU8aFJ3tPDh74jF1VTd6OM9YZL8UIOLJMT851ZE=",
+        "user_role": "Sustainability Head, Tata Group",
+        "Description": "Waste management reduced Mumbai landfill use.",
+        "user_profile_img": "https://media.istockphoto.com/id/1481909573/photo/foot-massage-by-blind-people.jpg?s=612x612&w=0&k=20&c=2GCnSRGGaRfcqnctMTmzmHtbBmKFGndNwLZs94ahUS8=",
+        "user_name": "Amitabh Ghosh"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1481909573/photo/foot-massage-by-blind-people.jpg?s=612x612&w=0&k=20&c=2GCnSRGGaRfcqnctMTmzmHtbBmKFGndNwLZs94ahUS8=",
+        "user_role": "Rural Health Director",
+        "Description": "Mobile health units aided Odisha villages.",
+        "user_profile_img": "https://media.istockphoto.com/id/1324636643/photo/a-view-of-a-canteen-serving-free-food-for-the-shelter-less-people-who-are-waiting-in-line.jpg?s=612x612&w=0&k=20&c=QGyM5VIC6t9ltal3AkdMxNqIx6edg5PkAjp_xRUMQNI=",
+        "user_name": "Dr. Meena Kumari"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1324636643/photo/a-view-of-a-canteen-serving-free-food-for-the-shelter-less-people-who-are-waiting-in-line.jpg?s=612x612&w=0&k=20&c=QGyM5VIC6t9ltal3AkdMxNqIx6edg5PkAjp_xRUMQNI=",
+        "user_role": "Founder, Skill India",
+        "Description": "Vocational training placed youth in Hyderabad.",
+        "user_profile_img": "https://media.istockphoto.com/id/2152881269/video/hands-of-poor-indian-children-asking-for-drinking-water.jpg?s=640x640&k=20&c=qEExN150sZJ0hBH7pxqbTsVhWrbYj2--ZjcPocHrpoM=",
+        "user_name": "Rakesh Pillai"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/2152881269/video/hands-of-poor-indian-children-asking-for-drinking-water.jpg?s=640x640&k=20&c=qEExN150sZJ0hBH7pxqbTsVhWrbYj2--ZjcPocHrpoM=",
+        "user_role": "Social Worker, Care India",
+        "Description": "Sanitation project transformed Bihar villages.",
+        "user_profile_img": "https://media.istockphoto.com/id/2176526523/photo/panskura-flood-relief-camp-series.jpg?s=612x612&w=0&k=20&c=9pYBbhiAmCGSWgJu470TkX1AiuwLSzb5tZXZCatH66c=",
+        "user_name": "Lakshmi Nair"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/2176526523/photo/panskura-flood-relief-camp-series.jpg?s=612x612&w=0&k=20&c=9pYBbhiAmCGSWgJu470TkX1AiuwLSzb5tZXZCatH66c=",
+        "user_role": "HR Manager, Infosys",
+        "Description": "Internships empowered Chennai students.",
+        "user_profile_img": "https://media.istockphoto.com/id/1154764439/photo/weekly-food-distribution-by-world-peace-prayer-mission.jpg?s=612x612&w=0&k=20&c=9nFJf5u17KW9U3mxH0UrEuS3w137neH-YyOKdNPx10c=",
+        "user_name": "Nitin Yadav"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1154764439/photo/weekly-food-distribution-by-world-peace-prayer-mission.jpg?s=612x612&w=0&k=20&c=9nFJf5u17KW9U3mxH0UrEuS3w137neH-YyOKdNPx10c=",
+        "user_role": "Program Officer, UNICEF India",
+        "Description": "Child protection reduced Jharkhand labor cases.",
+        "user_profile_img": "https://media.istockphoto.com/id/1397943139/photo/gathering-of-rural-women-in-a-kheriya-sabar-village-of-purulia-west-bengal.jpg?s=1024x1024&w=is&k=20&c=w3i8U9n22FZIIuT4MgmcZSSQFzB4rKnYZ3JIn35cdK8=",
+        "user_name": "Shalini Bose"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1397943139/photo/gathering-of-rural-women-in-a-kheriya-sabar-village-of-purulia-west-bengal.jpg?s=1024x1024&w=is&k=20&c=w3i8U9n22FZIIuT4MgmcZSSQFzB4rKnYZ3JIn35cdK8=",
+        "user_role": "MD, Bharat Textiles",
+        "Description": "Textile training boosted Gujarat workforce.",
+        "user_profile_img": "https://media.istockphoto.com/id/488245830/photo/multi-ethnic-group-of-teenagers-hold-volunteer-sign-outdoors.jpg?s=612x612&w=0&k=20&c=T8835ChF3F8V2ZPUQS4nwXsDJuhuUUYQfiQNvmWLAXA=",
+        "user_name": "Gaurav Malhotra"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/488245830/photo/multi-ethnic-group-of-teenagers-hold-volunteer-sign-outdoors.jpg?s=612x612&w=0&k=20&c=T8835ChF3F8V2ZPUQS4nwXsDJuhuUUYQfiQNvmWLAXA=",
+        "user_role": "Community Leader, Adivasi Sangh",
+        "Description": "Tribal welfare uplifted Chhattisgarh families.",
+        "user_profile_img": "https://media.istockphoto.com/id/2192124498/photo/a-hindu-guruji-serving-food-or-prasad-to-the-devotees-during-ugadi-makara-sankranti-or-pongal.jpg?s=612x612&w=0&k=20&c=T71iG7Tp4OxqdO0wd6t4AtjUKDKFKKRESCMmrIcuJv8=",
+        "user_name": "Tara Shetty"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/2192124498/photo/a-hindu-guruji-serving-food-or-prasad-to-the-devotees-during-ugadi-makara-sankranti-or-pongal.jpg?s=612x612&w=0&k=20&c=T71iG7Tp4OxqdO0wd6t4AtjUKDKFKKRESCMmrIcuJv8=",
+        "user_role": "VP Sales, ITC Limited",
+        "Description": "Rural marketing increased Andhra sales.",
+        "user_profile_img": "https://media.istockphoto.com/id/2165435307/photo/doctor-taking-body-temperature-of-her-patient-remote-village-in-india.jpg?s=612x612&w=0&k=20&c=leWNeFSzn-mSKbRT4uXl3bVb_qMPOKaeMjVcx2K-gAE=",
+        "user_name": "Vivek Chopra"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/2165435307/photo/doctor-taking-body-temperature-of-her-patient-remote-village-in-india.jpg?s=612x612&w=0&k=20&c=leWNeFSzn-mSKbRT4uXl3bVb_qMPOKaeMjVcx2K-gAE=",
+        "user_role": "Teacher, Vidya Mandir",
+        "Description": "Learning tools enhanced Delhi classroom engagement.",
+        "user_profile_img": "https://static.vecteezy.com/system/resources/previews/023/236/389/non_2x/forming-heart-shape-isolated-on-blue-background-generative-ai-photo.jpeg",
+        "user_name": "Aishwarya Menon"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://static.vecteezy.com/system/resources/previews/023/236/389/non_2x/forming-heart-shape-isolated-on-blue-background-generative-ai-photo.jpeg",
+        "user_role": "Doctor, AIIMS Delhi",
+        "Description": "Health camps improved Delhi slum conditions.",
+        "user_profile_img": "https://static.vecteezy.com/system/resources/previews/023/328/428/non_2x/volunteers-from-the-asian-youth-community-using-rubbish-bags-cleaning-up-nature-par-photo.jpg",
+        "user_name": "Dr. Rohit Verma"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://static.vecteezy.com/system/resources/previews/023/328/428/non_2x/volunteers-from-the-asian-youth-community-using-rubbish-bags-cleaning-up-nature-par-photo.jpg",
+        "user_role": "Volunteer, CRY India",
+        "Description": "Child rights awareness grew in Mumbai.",
+        "user_profile_img": "https://static.vecteezy.com/system/resources/previews/010/445/291/non_2x/group-of-happy-african-volunteers-hold-blank-board-with-together-sign-in-park-africa-volunteering-charity-people-and-ecology-concept-photo.jpg",
+        "user_name": "Deepika Rao"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://static.vecteezy.com/system/resources/previews/010/445/291/non_2x/group-of-happy-african-volunteers-hold-blank-board-with-together-sign-in-park-africa-volunteering-charity-people-and-ecology-concept-photo.jpg",
+        "user_role": "Engineer, Larsen & Toubro",
+        "Description": "Infra support aided Telangana projects.",
+        "user_profile_img": "https://media.istockphoto.com/id/1134241297/photo/kiss-on-the-cheek.jpg?s=1024x1024&w=is&k=20&c=flKz03sZUC8YhCuvZ5F6z32VBa1Ezab9C4aUe47waFI=",
+        "user_name": "Manish Kumar"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://media.istockphoto.com/id/1134241297/photo/kiss-on-the-cheek.jpg?s=1024x1024&w=is&k=20&c=flKz03sZUC8YhCuvZ5F6z32VBa1Ezab9C4aUe47waFI=",
+        "user_role": "CEO, Urban Ventures",
+        "Description": "Smart city ideas enhanced Kolkata planning.",
+        "user_profile_img": "https://static.vecteezy.com/system/resources/previews/023/236/389/large_2x/forming-heart-shape-isolated-on-blue-background-generative-ai-photo.jpeg",
+        "user_name": "Shruti Das"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://static.vecteezy.com/system/resources/previews/023/236/389/large_2x/forming-heart-shape-isolated-on-blue-background-generative-ai-photo.jpeg",
+        "user_role": "Farmer, Krishi Co-op",
+        "Description": "Organic farming training helped Haryana yields.",
+        "user_profile_img": "https://static.vecteezy.com/system/resources/previews/010/445/291/large_2x/group-of-happy-african-volunteers-hold-blank-board-with-together-sign-in-park-africa-volunteering-charity-people-and-ecology-concept-photo.jpg",
+        "user_name": "Vijay Yadav"
+      }
+    },
+    {
+      "testimonial_content": {
+        "Image": "https://static.vecteezy.com/system/resources/previews/010/445/291/large_2x/group-of-happy-african-volunteers-hold-blank-board-with-together-sign-in-park-africa-volunteering-charity-people-and-ecology-concept-photo.jpg",
+        "user_role": "Student, IIT Madras",
+        "Description": "Mentorship program boosted my career path.",
+        "user_profile_img": "https://media.istockphoto.com/id/941788480/photo/portrait-of-girl-kid-having-mid-day-meal-in-indian-school.jpg?s=612x612&w=0&k=20&c=tdMRbWtA9rtYSE_6EpXpSl5E4d4xdvqK7egdYd_Q_MM=",
+        "user_name": "Kiran Patel"
+      }
+    }
+  ]

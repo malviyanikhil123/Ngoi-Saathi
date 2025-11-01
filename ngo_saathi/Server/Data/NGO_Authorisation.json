@@ -1,0 +1,281 @@
+[
+    {
+        "registrationNumber": "NGO-2025-98765",
+        "email": "sevasansthan@gmail.com",
+        "password": "$2a$10$XvY9rVb6WQ2z9Qz/NdJm2ObX9qZcFLDq8GzD3N1QJ6OCF/J0TTlYm",
+        "name": "Seva Sansthan",
+        "isVerified": true,
+        "isApproved": true,
+        "approvalStatus": "approved",
+        "verificationToken": "6f3e29e7-9c2a-4a8c-b529-83dc55f1a871",
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-02T10:30:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-12345",    
+        "email": "contact@indianwelfare.org",
+        "password": "$2b$12$JAfjl1qE3AJ2yTIV0SEjJO4/h/RoqoAhWbYY2SJyE.e5O7PyxjmNy",
+        "name": "Indian Welfare Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-01T12:00:00.000Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-65432",   
+        "email": "support@helpinghands.org",
+        "password": "$2b$10$geZUefoJvqIWY4CyeiC0Y.oKcLRvpjEl/iisKLV3o.Ermvc7mziPe",
+        "name": "Helping Hands Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-01T00:00:00.000Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-78902",    
+        "email": "info@brightfuture.org",
+        "password": "$2b$10$v1vgNHajfPzZ8l/h5w0HTuOwUTSTGvghTiZJusEp9TTV3oaLFY.Oe",
+        "name": "Bright Future Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-03-30T00:00:00.000Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-78945",   
+        "email": "contact@hopeandcare.org",
+        "password": "$2a$10$Q9sPzE2HbFj8m/H6fRzTZeOb9HQ3wsXkQjMoOCU8tTgXU0hztHt2O", 
+        "name": "Hope and Care Foundation",
+        "isVerified": true,
+        "isApproved": true,
+        "approvalStatus": "approved",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-01T00:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-98565",
+        "email": "support@udaanfoundation.org",
+        "password": "$2a$10$X1vPfRQkV8lE4x0R6y/jKepdcj9xKfJFDY7U.yGe7mErL8m7ZbW5m",
+        "name": "Udaan Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-02T00:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-55432",  
+        "email": "admin@sankalpseva.org",
+        "password": "$2a$10$N9qo8uLOickgx2ZMRZo5i.eB4bJm1Qm/EUfrS7R22T5dMmM7m7M9O",  
+        "name": "Sankalp Seva Trust",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-01T10:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-11223",  
+        "email": "info@jeevanjyoti.org",
+        "password": "$2a$10$XvF9jKlG7mXz8vY0yW3UqOL1aPq2B6VqQZQ9n9Fy9UjKczJtvqjJS",  
+        "name": "Jeevan Jyoti Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-01T12:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-77889",  
+        "email": "contact@pragatifoundation.org",
+        "password": "$2a$10$K1vXJvG2J4oGzH8NdDf3auK5YXyBBx4LQyHXYGQbLz1x83e5QmMCq",
+        "name": "Pragati Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-03T10:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-99234",
+        "email": "support@udaanwelfare.org",
+        "password": "$2b$12$/q05oOWT/oq2uGzUIwjF3.mZ9VfviBkHwob65UUx/qv8gALt00OP.",
+        "name": "Udaan Welfare Society",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-07-01T00:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-90321",  
+        "email": "info@pragatisevatrust.org",
+        "password": "$2b$12$Veoz7hWE66jWqvPYoWEHMemBfWQbbdRG1an8YeEScL85YDztFJ4fi",
+        "name": "Pragati Seva Trust",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-01T12:00:00.000Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-91567",  
+        "email": "contact@sparshfoundation.org",
+        "password": "$2a$10$QWERTYUIOPLKJHGFDSA1234567890ZXCVBNM", 
+        "name": "Sparsh Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-03T12:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-92784", 
+        "email": "info@aarohanwelfare.org",
+        "password": "$2a$10$X3s1pG6YHf9z2P5BKlK6fuoKZhH2WxlMZc8OqB3D0qF14Pjv/E78W", 
+        "name": "Aarohan Welfare Society",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-06-01T12:00:00.000Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-93821",
+        "email": "contact@nirmaanseva.org",
+        "password": "$2b$12$dYZYDlex7NdFUDTSlm3AJuQO12Lr8AHDgBA6gExNTEGXbMTywzahW",
+        "name": "Nirmaan Seva Trust",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-01T00:00:00.000Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-94567",  
+        "email": "support@sarthakfoundation.org",
+        "password": "$2a$10$zT9cQ1RPl1uE1G5RyCzjquQ2xBvWpKzgHoP3k5i0hK/IlXQzH4C6W",
+        "name": "Sarthak Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-10T10:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-98234",   
+        "email": "info@ujjwalbharat.org",
+        "password": "<your-hashed-password-here>",
+        "name": "Ujjwal Bharat Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-10T10:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-67543",   
+        "email": "contact@nayisoch.org",
+        "password": "<your_hashed_password_here>",
+        "name": "Nayi Soch Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-04-01T10:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-67890", 
+        "email": "info@navjyotikalyan.org",
+        "password": "$2a$10$X9Z1w7PqE6lUJvTLv6ExEuX0k7JGlyuXf1EuEv5o8lGz8ftoBuNDS",  
+        "name": "Navjyoti Kalyan Sanstha",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-07-01T10:00:00.000Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-45678",
+        "email": "contact@swasthyavikas.org",
+        "password": "$2a$10$X9Z1w7PqE6lUJvTLv6ExEuX0k6GJLuXf1EuEv5o8lGz8ftoBuNDS",
+        "name": "Swasthya Vikas Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-06-01T10:00:00Z"
+      },
+
+      {
+        "registrationNumber": "NGO-2025-56789",  
+        "email": "info@greenfuturefoundation.org",
+        "password": "$3a$10$X7Z1w7PqE6lUJvTLv5ExEuX0k6GJLuXf1EuEv5o8lGz8ftoBuNDS",
+        "name": "Green Future Foundation",
+        "isVerified": false,
+        "isApproved": false,
+        "approvalStatus": "pending",
+        "verificationToken": null,
+        "resetPasswordToken": null,
+        "resetPasswordExpires": null,
+        "createdAt": "2025-08-01T10:00:00Z"
+      }
+]

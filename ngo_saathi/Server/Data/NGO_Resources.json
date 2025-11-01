@@ -1,0 +1,382 @@
+[
+  {
+    "ngoId": "652f0a9e4b8e3c00123abcd1", 
+    "registrationNumber": "NGO-2025-98765",
+    "name": "Nutritious Meal Kits",
+    "category": "Food and Groceries",
+    "description": "Essential meal kits containing rice, pulses, and vegetables for underprivileged children.",
+    "quantity": {
+      "required": 1000,
+      "received": 250,
+      "unit": "kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-04-15T00:00:00.000Z",
+    "notes": "Additional donations required to meet the full requirement.",
+    "createdAt": "2025-04-02T00:00:00.000Z",
+    "updatedAt": "2025-04-02T00:00:00.000Z"
+  },
+
+  {
+    "ngoId": "65a4b1234cde5678f9012345",        
+    "registrationNumber": "NGO-2025-12345",
+    "name": "Educational Books for Underprivileged Children",
+    "category": "Stationery and Books",
+    "description": "A collection of educational books, including textbooks, storybooks, and workbooks, to support the learning of underprivileged children under our education initiative.",
+    "quantity": {
+      "required": 1000,
+      "received": 250,
+      "unit": "Books"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-05-01T00:00:00.000Z",
+    "notes": "Seeking donations of books in good condition, especially for grades 1-10.",
+    "createdAt": "2025-04-01T12:00:00.000Z",
+    "updatedAt": "2025-04-01T12:00:00.000Z"
+  },
+
+  {
+    "ngoId": "65a4b2c34d5e678901234567",      
+    "registrationNumber": "NGO-2025-65432",
+    "name": "Educational Kits for Underprivileged Children",
+    "category": "Educational Materials",
+    "description": "Providing school kits including notebooks, pens, pencils, and other essentials to underprivileged children to support their education.",
+    "quantity": {
+      "required": 500,
+      "received": 120,
+      "unit": "kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-06-30T00:00:00.000Z",
+    "notes": "Additional support needed to meet the required target. Seeking more donors and sponsors.",
+    "createdAt": "2025-04-01T00:00:00.000Z",
+    "updatedAt": "2025-04-01T00:00:00.000Z"
+  },
+
+  {
+    "ngoId": "660a1b2c3d4e5f6789012345",     
+    "registrationNumber": "NGO-2025-78902",
+    "name": "Tree Saplings for Afforestation",
+    "category": "Others",
+    "description": "Tree saplings required for afforestation drives to promote environmental sustainability and combat climate change.",
+    "quantity": {
+      "required": 5000,
+      "received": 1500,
+      "unit": "saplings"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-04-30T00:00:00.000Z",
+    "notes": "Looking for native tree saplings suitable for urban and rural plantation.",
+    "createdAt": "2025-03-30T00:00:00.000Z",
+    "updatedAt": "2025-03-30T00:00:00.000Z"
+  },
+
+  {
+      "ngoId": "65f4b9c7cfae4b0012d5a678",   
+      "registrationNumber": "NGO-2025-78945",
+      "name": "Medical Kits for Health Camp",
+      "category": "Medical Supplies",
+      "description": "Essential medical kits including bandages, antiseptics, and basic medicines for the upcoming health camp.",
+      "quantity": {
+        "required": 200,
+        "received": 50,
+        "unit": "Kits"
+      },
+      "priority": "Critical",
+      "status": "Partially Fulfilled",
+      "targetDate": "2025-06-10T00:00:00Z",
+      "notes": "Additional supplies needed for 150 more kits.",
+      "createdAt": "2025-04-01T00:00:00Z",
+      "updatedAt": "2025-04-01T00:00:00Z"
+  },
+
+  {
+    "ngoId": "660abcdef123456789abcdef",   
+    "registrationNumber": "NGO-2025-98565",
+    "name": "Educational Kits for Underprivileged Children",
+    "category": "Educational Materials",
+    "description": "A set of educational kits containing textbooks, notebooks, and stationery items for underprivileged children to support their learning.",
+    "quantity": {
+      "required": 500,
+      "received": 200,
+      "unit": "Kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-05-30T00:00:00Z",
+    "notes": "Seeking additional donors to meet the full requirement before the upcoming academic session.",
+    "createdAt": "2025-04-02T00:00:00Z",
+    "updatedAt": "2025-04-02T00:00:00Z"
+  },
+
+  {
+    "ngoId": "660a5c1b4f1a2b001c3e4567",  
+    "registrationNumber": "NGO-2025-55432",
+    "name": "Medical Kits for Free Health Camps",
+    "category": "Medical Supplies",
+    "description": "Essential medical kits including first-aid, BP monitors, thermometers, and basic medicines for free health camps organized by Sankalp Seva Trust.",
+    "quantity": {
+      "required": 200,
+      "received": 50,
+      "unit": "kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-07-01",
+    "notes": "Additional support needed to meet the full requirement for upcoming health camps.",
+    "createdAt": "2025-04-01T10:00:00Z",
+    "updatedAt": "2025-04-01T10:00:00Z"
+  },
+
+  {
+    "ngoId": "65a12345b6c7890123d45678",   
+    "registrationNumber": "NGO-2025-11223",
+    "name": "Educational Kits for Underprivileged Children",
+    "category": "Educational Materials",
+    "description": "A set of educational kits including notebooks, pencils, erasers, and basic learning guides to support underprivileged children in their studies.",
+    "quantity": {
+      "required": 500,
+      "received": 100,
+      "unit": "kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-05-10",
+    "notes": "Looking for additional donors to fulfill the remaining kits requirement.",
+    "createdAt": "2025-04-01T12:00:00Z",
+    "updatedAt": "2025-04-01T12:00:00Z"
+  },
+
+  {
+    "ngoId": "660d5f3a2f4b3c001e8d5a67",   
+    "registrationNumber": "NGO-2025-77889",
+    "name": "Vocational Training Kits",
+    "category": "Educational Materials",
+    "description": "Training kits including sewing machines, fabric, and tools for women enrolled in skill development programs.",
+    "quantity": {
+      "required": 50,
+      "received": 10,
+      "unit": "kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-06-01",
+    "notes": "Seeking more donors for the remaining kits. Any contributions are highly appreciated.",
+    "createdAt": "2025-04-03T10:00:00Z",
+    "updatedAt": "2025-04-03T10:00:00Z"
+  },
+
+  {
+    "ngoId": "60a7c7b9d4f3e91a3c8b4567",  
+    "registrationNumber": "NGO-2025-99234",
+    "name": "School Backpacks for Underprivileged Children",
+    "category": "Educational Materials",
+    "description": "Providing school backpacks filled with essential educational supplies to children in need.",
+    "quantity": {
+      "required": 500,
+      "received": 120,
+      "unit": "pieces"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-08-01T00:00:00Z",
+    "notes": "We are still in need of 380 more backpacks before the start of the new school year.",
+    "createdAt": "2025-07-01T00:00:00Z",
+    "updatedAt": "2025-07-01T00:00:00Z"
+  },
+
+  {
+    "ngoId": "660f1a2b3c4d5e6f7a8b9c0d", 
+    "registrationNumber": "NGO-2025-90321",
+    "name": "Medical Supplies for Free Health Camps",
+    "category": "Medical Supplies",
+    "description": "Essential medical supplies including first aid kits, gloves, masks, sanitizers, and basic medicines required for upcoming health camps.",
+    "quantity": {
+      "required": 500,
+      "received": 150,
+      "unit": "kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-06-01T00:00:00.000Z",
+    "notes": "Seeking additional donations of antiseptics, pain relievers, and diagnostic kits.",
+    "createdAt": "2025-04-01T12:00:00.000Z",
+    "updatedAt": "2025-04-01T12:00:00.000Z"
+  },
+
+  {
+    "ngoId": "660b2f9f8c9a3d001f0e1234",     
+    "registrationNumber": "NGO-2025-91567",
+    "name": "School Stationery Kit",
+    "category": "Stationery and Books",
+    "description": "Essential school stationery kits for underprivileged children, including notebooks, pens, pencils, erasers, and rulers.",
+    "quantity": {
+      "required": 1000,
+      "received": 250,
+      "unit": "Kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-06-15",
+    "notes": "Needed before the start of the new school year.",
+    "createdAt": "2025-04-03T12:00:00Z",
+    "updatedAt": "2025-04-03T12:00:00Z"
+  },
+
+  
+  {
+      "ngoId": "660f1a7b2e9f1a001c3e4b56",   
+      "registrationNumber": "NGO-2025-92784",
+      "name": "Vocational Training Kits",
+      "category": "Educational Materials",
+      "description": "Training kits including sewing machines, fabric, and embroidery tools for skill development programs.",
+      "quantity": {
+        "required": 100,
+        "received": 20,
+        "unit": "kits"
+      },
+      "priority": "High",
+      "status": "Partially Fulfilled",
+      "targetDate": "2025-07-01T00:00:00.000Z",
+      "notes": "Additional kits required for upcoming workshops.",
+      "createdAt": "2025-06-01T12:00:00.000Z",
+      "updatedAt": "2025-06-01T12:00:00.000Z"
+  },
+
+  {
+    "ngoId": "65f8c1e2b4d1a9b123456789",   
+    "registrationNumber": "NGO-2025-93821",
+    "name": "Medical Kits for Free Health Camps",
+    "category": "Medical Supplies",
+    "description": "Essential medical kits containing first aid, basic medicines, and diagnostic tools for conducting free healthcare camps in rural areas.",
+    "quantity": {
+      "required": 500,
+      "received": 200,
+      "unit": "Kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-06-01T00:00:00.000Z",
+    "notes": "Additional 300 medical kits needed before the scheduled health camp in June.",
+    "createdAt": "2025-04-01T00:00:00.000Z",
+    "updatedAt": "2025-04-01T00:00:00.000Z"
+  },
+
+  {
+    "ngoId": "660b2f8f4d9f2e0012345678",   
+    "registrationNumber": "NGO-2025-94567",
+    "name": "Educational Kits for Underprivileged Children",
+    "category": "Educational Materials",
+    "description": "Providing complete educational kits including textbooks, notebooks, and learning aids for children from marginalized communities.",
+    "quantity": {
+      "required": 500,
+      "received": 120,
+      "unit": "kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-08-15",
+    "notes": "Need urgent support to meet the full requirement before the new academic session starts.",
+    "createdAt": "2025-06-01",
+    "updatedAt": "2025-06-01"
+  },
+
+  {
+    "ngoId": "660f3c28b15c4b001f3d5a60",   
+    "registrationNumber": "NGO-2025-98234",
+    "name": "Medical Kits for Rural Health Camps",
+    "category": "Medical Supplies",
+    "description": "Essential medical kits containing first aid, basic medicines, bandages, and hygiene products for rural healthcare camps.",
+    "quantity": {
+      "required": 500,
+      "received": 120,
+      "unit": "Kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-06-01T00:00:00Z",
+    "notes": "Need additional contributions from sponsors for complete fulfillment.",
+    "createdAt": "2025-04-10T10:00:00Z",
+    "updatedAt": "2025-04-10T10:00:00Z"
+  },
+
+  {
+    "ngoId": "660a1b2c3d4e5f6789012345",  
+    "registrationNumber": "NGO-2025-67543",
+    "name": "Digital Learning Kits",
+    "category": "Educational Materials",
+    "description": "Tablets pre-loaded with e-learning content to support underprivileged students in digital education.",
+    "quantity": {
+      "required": 500,
+      "received": 120,
+      "unit": "pieces"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-06-30T00:00:00Z",
+    "notes": "Seeking additional sponsors for the remaining tablets.",
+    "createdAt": "2025-04-01T10:00:00Z",
+    "updatedAt": "2025-04-01T10:00:00Z"
+  },
+
+  {
+    "ngoId": "660f8a2b12e34b7890123456",   
+    "registrationNumber": "NGO-2025-67890",
+    "name": "First Aid Kits",
+    "category": "Medical Supplies",
+    "description": "Essential first aid kits containing bandages, antiseptic wipes, gloves, and pain relievers for use in health camps and emergencies.",
+    "quantity": {
+      "required": 500,
+      "received": 150,
+      "unit": "kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-08-10T00:00:00.000Z",
+    "notes": "Additional supplies needed for upcoming health check-up camps.",
+    "createdAt": "2025-07-01T10:00:00.000Z",
+    "updatedAt": "2025-07-01T10:00:00.000Z"
+  },
+
+  {
+    "ngoId": "661f1a2b3c4d5e6f7g8h9i0j",    
+    "registrationNumber": "NGO-2025-45678",
+    "name": "Essential Medical Supplies",
+    "category": "Medical Supplies",
+    "description": "A stock of essential medical supplies including first aid kits, sanitizers, and basic medicines for health camps and community support.",
+    "quantity": {
+      "required": 1000,
+      "received": 200,
+      "unit": "kits"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-08-15",
+    "notes": "Additional stock required for upcoming free health check-up camps.",
+    "createdAt": "2025-06-01T10:00:00Z",
+    "updatedAt": "2025-06-01T10:00:00Z"
+  },
+
+  {
+    "ngoId": "60d5ec49f72b2a001c8a72a5",
+    "registrationNumber": "NGO-2025-56789",
+    "name": "Tree Saplings",
+    "category": "Others",
+    "description": "Saplings for afforestation drives and urban greening projects.",
+    "quantity": {
+      "required": 10000,
+      "received": 2000,
+      "unit": "saplings"
+    },
+    "priority": "High",
+    "status": "Partially Fulfilled",
+    "targetDate": "2025-07-01",
+    "notes": "Seeking donations and partnerships for additional saplings.",
+    "createdAt": "2025-04-03T12:00:00Z",
+    "updatedAt": "2025-04-03T12:00:00Z"
+  }
+]

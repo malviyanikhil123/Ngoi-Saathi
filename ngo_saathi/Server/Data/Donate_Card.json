@@ -1,0 +1,23 @@
+[
+  {
+    "ngoId": "67f6042571035faaf8670644",
+    "registrationNumber": "NGO-2025-35372",
+    "isActive": true,
+    "donateCardID": "DC-NGO--581832-9841",
+    "donation_card": {
+      "Image_URL": "https://media.istockphoto.com/id/941788480/photo/portrait-of-girl-kid-having-mid-day-meal-in-indian-school.jpg?s=612x612&w=0&k=20&c=tdMRbWtA9rtYSE_6EpXpSl5E4d4xdvqK7egdYd_Q_MM=",
+      "NGO_Name": "Hope Foundation",
+      "Description": "A day-long event providing free educational workshops for underprivileged children and vocational training sessions for women in Delhi slums.",
+      "Category": "Education",
+      "Target_Amount": "499999",
+      "Raised_Amount": 0,
+      "Donation_Link": "https://hopefoundation.org/donate-ed",
+      "Contact": {
+        "Email": "contact@hopefoundation.org",
+        "Phone": "9876543210"
+      },
+      "Created_At": "2025-04-09T06:19:41.870Z",
+      "donateCardID": "DC-NGO--581832-9841"
+    }
+  }
+]

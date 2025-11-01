@@ -1,0 +1,187 @@
+[
+          {
+            "ngoId": "67f6042571035faaf8670646",
+            "registrationNumber": "NGO-2025-35372",
+            "isActive": true,
+            "donateCardID": "DC-HF-001",
+            "donation_card": {
+              "Image_URL": "https://media.istockphoto.com/id/941788480/photo/portrait-of-girl-kid-having-mid-day-meal-in-indian-school.jpg?s=612x612&w=0&k=20&c=tdMRbWtA9rtYSE_6EpXpSl5E4d4xdvqK7egdYd_Q_MM=",
+              "NGO_Name": "Hope Foundation",
+              "Description": "Support our initiative to provide free educational workshops and nutritious meals for underprivileged children in Delhi slums.",
+              "Category": "Education",
+              "Target_Amount": 500000,
+              "Raised_Amount": 150000,
+              "Donation_Link": "https://hopefoundation.org/donate-education",
+              "Contact": {
+                "Email": "contact@hopefoundation.org",
+                "Phone": "9876543210"
+              },
+              "Created_At": "2025-04-01T10:00:00Z"
+            }
+          },
+          {
+            "ngoId": "67f6042571035faaf8670646",
+            "registrationNumber": "NGO-2025-35372",
+            "isActive": true,
+            "donateCardID": "DC-HF-002",
+            "donation_card": {
+              "Image_URL": "https://media.istockphoto.com/id/2199330940/photo/female-doctor-is-doing-an-injection-to-young-indian-girl-in-small-village.jpg?s=612x612&w=0&k=20&c=maO6hU2xaWwF2srqame3hGMIYoNgZ2hANbaNjtDeBmI=",
+              "NGO_Name": "Hope Foundation",
+              "Description": "Fund healthcare camps offering free medical checkups and vaccinations for children in rural areas.",
+              "Category": "Healthcare",
+              "Target_Amount": 300000,
+              "Raised_Amount": 90000,
+              "Donation_Link": "https://hopefoundation.org/donate-health",
+              "Contact": {
+                "Email": "contact@hopefoundation.org",
+                "Phone": "9876543210"
+              },
+              "Created_At": "2025-04-02T14:00:00Z"
+            }
+          },
+        
+          {
+            "ngoId": "67f605f771035faaf8670657",
+            "registrationNumber": "NGO-2025-60072",
+            "isActive": true,
+            "donateCardID": "DC-BFT-001",
+            "donation_card": {
+              "Image_URL": "https://media.istockphoto.com/id/1224097983/photo/social-workers-helping-poor-people-during-lockdown-in-kolkata.jpg?s=612x612&w=0&k=20&c=HQU4S24kKrdn9rQeaQPXUHlFbvqFgFk04bDOMW_ZM-Q=",
+              "NGO_Name": "Bright Future Trust",
+              "Description": "Help us provide vocational training and job placement assistance to unemployed youth in urban slums.",
+              "Category": "Employment",
+              "Target_Amount": 400000,
+              "Raised_Amount": 200000,
+              "Donation_Link": "https://brightfuturetrust.org/donate-jobs",
+              "Contact": {
+                "Email": "info@brightfuturetrust.org",
+                "Phone": "9123456789"
+              },
+              "Created_At": "2025-04-03T09:00:00Z"
+            }
+          },
+        
+          {
+            "ngoId": "67f606a771035faaf8670668",
+            "registrationNumber": "NGO-2025-70013",
+            "isActive": true,
+            "donateCardID": "DC-GES-001",
+            "donation_card": {
+              "Image_URL": "https://static.vecteezy.com/system/resources/previews/023/328/428/non_2x/volunteers-from-the-asian-youth-community-using-rubbish-bags-cleaning-up-nature-par-photo.jpg",
+              "NGO_Name": "Green Earth Society",
+              "Description": "Join our tree plantation drive to combat deforestation and promote sustainable living in rural India.",
+              "Category": "Environment",
+              "Target_Amount": 600000,
+              "Raised_Amount": 250000,
+              "Donation_Link": "https://greenearthsociety.org/donate-trees",
+              "Contact": {
+                "Email": "green@earthsociety.org",
+                "Phone": "9234567890"
+              },
+              "Created_At": "2025-04-04T11:00:00Z"
+            }
+          },
+          {
+            "ngoId": "67f606a771035faaf8670668",
+            "registrationNumber": "NGO-2025-70013",
+            "isActive": true,
+            "donateCardID": "DC-GES-002",
+            "donation_card": {
+              "Image_URL": "https://media.istockphoto.com/id/49711063/photo/volunteers-group-preparing-to-collect-rubbish-and-junk-from-the-woods-recycling-plastic-waste-and-other-trash-in-bags-environmental-activists-protecting-the-nature-by-picking-up-garbage-camera-b",
+              "NGO_Name": "Green Earth Society",
+              "Description": "Support our cleanup campaign to remove plastic waste from rivers and promote eco-friendly practices.",
+              "Category": "Environment",
+              "Target_Amount": 350000,
+              "Raised_Amount": 120000,
+              "Donation_Link": "https://greenearthsociety.org/donate-cleanup",
+              "Contact": {
+                "Email": "green@earthsociety.org",
+                "Phone": "9234567890"
+              },
+              "Created_At": "2025-04-05T15:00:00Z"
+            }
+          },
+        
+          {
+            "ngoId": "67f607b771035faaf8670679",
+            "registrationNumber": "NGO-2025-80024",
+            "isActive": true,
+            "donateCardID": "DC-EIS-001",
+            "donation_card": {
+              "Image_URL": "https://media.istockphoto.com/id/1281125532/photo/women-members-of-a-welfare-association-at-a-charity-event-in-kolkata.jpg?s=612x612&w=0&k=20&c=P1vJezY9S6tUebk8rRN17HT2bkJKaayZbRsEq8fFL5E=",
+              "NGO_Name": "Empower India Section 8",
+              "Description": "Empower women through skill development programs and microfinance support in underserved communities.",
+              "Category": "Women Empowerment",
+              "Target_Amount": 450000,
+              "Raised_Amount": 180000,
+              "Donation_Link": "https://empowerindia.org/donate-women",
+              "Contact": {
+                "Email": "info@empowerindia.org",
+                "Phone": "9345678901"
+              },
+              "Created_At": "2025-04-06T10:30:00Z"
+            }
+          },
+        
+          {
+            "ngoId": "67f608c771035faaf867068a",
+            "registrationNumber": "NGO-2025-90035",
+            "isActive": true,
+            "donateCardID": "DC-CHT-001",
+            "donation_card": {
+              "Image_URL": "https://media.istockphoto.com/id/1397940957/photo/group-of-sabar-tribal-women-with-their-children-present-at-a-charity-camp-in-a-village-of.jpg?s=612x612&w=0&k=20&c=-ULRlOOaFuEiI_8CxZMicoG29eHSNCISzn6oJurKDXI=",
+              "NGO_Name": "Child Haven Trust",
+              "Description": "Provide shelter, education, and healthcare to orphaned children in tribal regions of India.",
+              "Category": "Children",
+              "Target_Amount": 700000,
+              "Raised_Amount": 300000,
+              "Donation_Link": "https://childhaventrust.org/donate-kids",
+              "Contact": {
+                "Email": "support@childhaventrust.org",
+                "Phone": "9456789012"
+              },
+              "Created_At": "2025-04-07T12:00:00Z"
+            }
+          },
+          {
+            "ngoId": "67f608c771035faaf867068a",
+            "registrationNumber": "NGO-2025-90035",
+            "isActive": true,
+            "donateCardID": "DC-CHT-002",
+            "donation_card": {
+              "Image_URL": "https://media.istockphoto.com/id/1324636643/photo/a-view-of-a-canteen-serving-free-food-for-the-shelter-less-people-who-are-waiting-in-line.jpg?s=612x612&w=0&k=20&c=QGyM5VIC6t9ltal3AkdMxNqIx6edg5PkAjp_xRUMQNI=",
+              "NGO_Name": "Child Haven Trust",
+              "Description": "Fund our free meal program to ensure no child goes hungry in our shelter homes.",
+              "Category": "Children",
+              "Target_Amount": 250000,
+              "Raised_Amount": 100000,
+              "Donation_Link": "https://childhaventrust.org/donate-food",
+              "Contact": {
+                "Email": "support@childhaventrust.org",
+                "Phone": "9456789012"
+              },
+              "Created_At": "2025-04-08T09:00:00Z"
+            }
+          },
+        
+          {
+            "ngoId": "67f609d771035faaf867069b",
+            "registrationNumber": "NGO-2025-10046",
+            "isActive": true,
+            "donateCardID": "DC-RUS-001",
+            "donation_card": {
+              "Image_URL": "https://media.istockphoto.com/id/1397942133/photo/a-rural-charity-programme-to-help-poor-sabar-villagers-in-purulia-west-bengal.jpg?s=612x612&w=0&k=20&c=cmXAbBC6x8bjcrvDZc5IScQIQiYGo0m4Ywr4jZvjox4=",
+              "NGO_Name": "Rural Uplift Society",
+              "Description": "Support rural development by funding clean water projects and agricultural training for farmers.",
+              "Category": "Rural Development",
+              "Target_Amount": 800000,
+              "Raised_Amount": 350000,
+              "Donation_Link": "https://ruraluplift.org/donate-water",
+              "Contact": {
+                "Email": "contact@ruraluplift.org",
+                "Phone": "9567890123"
+              },
+              "Created_At": "2025-04-08T11:00:00Z"
+            }
+          }
+        ]

@@ -1,0 +1,1940 @@
+[
+    {
+        "ngoId": "660af2c7e4b0d632f8a5e123", 
+        "registrationNumber": "NGO-2025-98765",
+        "title": "Education for All: A Literacy Drive",
+        "description": "Our NGO is organizing a literacy drive to help underprivileged children gain access to quality education. The event includes free book distribution, interactive learning sessions, and mentorship programs for children struggling with basic literacy. Join us in making a difference!",
+        "shortDescription": "A literacy drive to empower underprivileged children through education and mentorship.",
+        "category": "Community Service",
+        "startDate": "2025-06-10T00:00:00.000Z",
+        "endDate": "2025-06-15T00:00:00.000Z",
+        "startTime": "09:00 AM",
+        "endTime": "05:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "MG Road",
+            "city": "Bengaluru",
+            "state": "Karnataka",
+            "country": "India",
+            "postalCode": "560001"
+          },
+          "coordinates": {
+            "latitude": 12.9716,
+            "longitude": 77.5946
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/event-cover.jpg",
+          "gallery": [
+            "https://example.com/image1.jpg",
+            "https://example.com/image2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 2,
+          "list": [
+            {
+              "name": "Rohan Sharma",
+              "email": "rohan.sharma@example.com",
+              "phone": "+91 9876543210",
+              "registrationDate": "2025-04-01T00:00:00.000Z",
+              "attended": false
+            },
+            {
+              "name": "Priya Iyer",
+              "email": "priya.iyer@example.com",
+              "phone": "+91 9988776655",
+              "registrationDate": "2025-04-02T00:00:00.000Z",
+              "attended": false
+            }
+          ]
+        },
+        "volunteers": [
+          "660af2c7e4b0d632f8a5e456",
+          "660af2c7e4b0d632f8a5e789"
+        ],
+        "agenda": [
+          {
+            "time": "10:00 AM",
+            "title": "Opening Ceremony",
+            "description": "Welcome speech and introduction to the event.",
+            "speaker": "Dr. Anil Mehta"
+          },
+          {
+            "time": "12:00 PM",
+            "title": "Interactive Learning Sessions",
+            "description": "Engaging activities to teach children basic literacy skills.",
+            "speaker": "Ms. Pooja Verma"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "Infosys Foundation",
+            "logo": "https://example.com/infosys-logo.jpg",
+            "website": "https://infosys.org",
+            "contributionType": "Financial Support"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Event Brochure",
+            "type": "PDF",
+            "link": "https://example.com/brochure.pdf"
+          }
+        ],
+        "feedback": [
+          {
+            "rating": 5,
+            "comments": "A wonderful initiative! Looking forward to more such events.",
+            "submittedBy": "Amit Patel",
+            "submittedDate": "2025-06-16T00:00:00.000Z"
+          }
+        ],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 15
+        },
+        "createdAt": "2025-04-01T00:00:00.000Z",
+        "updatedAt": "2025-04-01T00:00:00.000Z"
+      },
+
+      {
+        "ngoId": "65a4b1234cde5678f9012345",     
+        "registrationNumber": "NGO-2025-12345",
+        "title": "Free Medical Camp for Underprivileged",
+        "description": "Indian Welfare Foundation is organizing a free medical camp in New Delhi to provide essential healthcare services to underprivileged communities. Our expert doctors will offer check-ups, free medicines, and health awareness sessions.",
+        "shortDescription": "A free medical camp providing essential healthcare services in New Delhi.",
+        "category": "Community Service",
+        "startDate": "2025-04-15T09:00:00.000Z",
+        "endDate": "2025-04-15T17:00:00.000Z",
+        "startTime": "09:00 AM",
+        "endTime": "05:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "123 NGO Street",
+            "city": "New Delhi",
+            "state": "Delhi",
+            "country": "India",
+            "postalCode": "110001"
+          },
+          "coordinates": {
+            "latitude": 28.6139,
+            "longitude": 77.2090
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/event-cover.jpg",
+          "gallery": [
+            "https://example.com/event-gallery1.jpg",
+            "https://example.com/event-gallery2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "09:30 AM",
+            "title": "Inauguration",
+            "description": "Opening ceremony with key speakers",
+            "speaker": "Rajesh Kumar"
+          },
+          {
+            "time": "10:00 AM",
+            "title": "General Check-ups",
+            "description": "Free health check-ups by expert doctors",
+            "speaker": "Medical Team"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Health Awareness Session",
+            "description": "Session on hygiene and nutrition",
+            "speaker": "Dr. Anita Sharma"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "ABC Pharmaceuticals",
+            "logo": "https://example.com/sponsor-logo.jpg",
+            "website": "https://abcpharma.com",
+            "contributionType": "Medicines and medical kits"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Health Awareness Brochure",
+            "type": "PDF",
+            "link": "https://example.com/resources/health-brochure.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-01T12:00:00.000Z",
+        "updatedAt": "2025-04-01T12:00:00.000Z"
+      },
+
+      {
+        "ngoId": "65a4b2c34d5e678901234567",     
+        "registrationNumber": "NGO-2025-65432",
+        "title": "Women Empowerment Workshop",
+        "description": "A workshop aimed at providing women with skill development opportunities in various fields such as tailoring, baking, and digital marketing.",
+        "shortDescription": "A skill development workshop for women empowerment.",
+        "category": "Workshop",
+        "startDate": "2025-06-15T00:00:00.000Z",
+        "endDate": "2025-06-15T00:00:00.000Z",
+        "startTime": "10:00 AM",
+        "endTime": "04:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "456 NGO Lane",
+            "city": "Mumbai",
+            "state": "Maharashtra",
+            "country": "India",
+            "postalCode": "400001"
+          },
+          "virtualLink": null,
+          "coordinates": {
+            "latitude": 19.0760,
+            "longitude": 72.8777
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/events/women-empowerment-cover.jpg",
+          "gallery": [
+            "https://example.com/events/gallery1.jpg",
+            "https://example.com/events/gallery2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 100,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "10:00 AM",
+            "title": "Opening Speech",
+            "description": "Introduction to women empowerment initiatives.",
+            "speaker": "Pooja Mehta"
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Skill Development Sessions",
+            "description": "Interactive sessions on tailoring, baking, and digital marketing.",
+            "speaker": "Industry Experts"
+          },
+          {
+            "time": "03:00 PM",
+            "title": "Q&A and Closing Remarks",
+            "description": "Addressing queries and discussing future opportunities.",
+            "speaker": "Amit Verma"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "ICICI Bank",
+            "logo": "https://example.com/sponsors/icici-bank-logo.jpg",
+            "website": "https://www.icicibank.com",
+            "contributionType": "Financial"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Workshop Guide",
+            "type": "PDF",
+            "link": "https://example.com/resources/workshop-guide.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-01T00:00:00.000Z",
+        "updatedAt": "2025-04-01T00:00:00.000Z"
+      },
+
+      {
+        "ngoId": "660a1b2c3d4e5f6789012345",     
+        "registrationNumber": "NGO-2025-78902",
+        "title": "Green Future - Tree Plantation Drive",
+        "description": "Join us in our mission to create a greener tomorrow. This event focuses on planting trees in urban areas to combat climate change and improve air quality.",
+        "shortDescription": "A tree plantation drive to promote environmental sustainability.",
+        "category": "Community Service",
+        "startDate": "2025-04-20T00:00:00.000Z",
+        "endDate": "2025-04-20T00:00:00.000Z",
+        "startTime": "08:00 AM",
+        "endTime": "02:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "Cubbon Park",
+            "city": "Bangalore",
+            "state": "Karnataka",
+            "country": "India",
+            "postalCode": "560001"
+          },
+          "coordinates": {
+            "latitude": 12.9764,
+            "longitude": 77.5929
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/event-tree-plantation.jpg",
+          "gallery": [
+            "https://example.com/gallery1.jpg",
+            "https://example.com/gallery2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 200,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "08:00 AM",
+            "title": "Event Opening & Welcome",
+            "description": "Introduction to the tree plantation drive and its impact on the environment.",
+            "speaker": "Suresh Menon (Founder, Bright Future Foundation)"
+          },
+          {
+            "time": "09:00 AM",
+            "title": "Tree Plantation Activity",
+            "description": "Volunteers will be assigned specific areas to plant trees.",
+            "speaker": "Event Coordinators"
+          },
+          {
+            "time": "12:00 PM",
+            "title": "Sustainability Talk",
+            "description": "Discussion on how individuals can contribute to a greener future.",
+            "speaker": "Ritika Kapoor (Trustee, Bright Future Foundation)"
+          },
+          {
+            "time": "01:30 PM",
+            "title": "Closing Ceremony & Certificates",
+            "description": "Acknowledgment of volunteers and distribution of certificates.",
+            "speaker": "Arjun Patel (Director, Bright Future Foundation)"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "EcoGreen Pvt Ltd",
+            "logo": "https://example.com/ecogreen-logo.jpg",
+            "website": "https://ecogreen.com",
+            "contributionType": "Financial & Material Support"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Tree Plantation Guide",
+            "type": "PDF",
+            "link": "https://example.com/tree-plantation-guide.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-03-30T00:00:00.000Z",
+        "updatedAt": "2025-03-30T00:00:00.000Z"
+      },
+
+      {
+        "ngoId": "65f4b9c7cfae4b0012d5a678",    
+        "registrationNumber": "NGO-2025-78945",
+        "title": "Free Health Camp for Underprivileged",
+        "description": "A free health check-up camp for underprivileged individuals, providing essential medical consultations, medicines, and health awareness sessions.",
+        "shortDescription": "Free medical check-ups and health awareness sessions for the underprivileged.",
+        "category": "Community Service",
+        "startDate": "2025-06-15T00:00:00Z",
+        "endDate": "2025-06-15T00:00:00Z",
+        "startTime": "09:00 AM",
+        "endTime": "05:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "25 Charity Lane",
+            "city": "Hyderabad",
+            "state": "Telangana",
+            "country": "India",
+            "postalCode": "500001"
+          },
+          "coordinates": {
+            "latitude": 17.3850,
+            "longitude": 78.4867
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/event-healthcamp.jpg",
+          "gallery": [
+            "https://example.com/event-gallery1.jpg",
+            "https://example.com/event-gallery2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "09:30 AM",
+            "title": "Opening Ceremony",
+            "description": "Welcome speech by the founder and introduction to the event.",
+            "speaker": "Deepak Reddy"
+          },
+          {
+            "time": "10:00 AM",
+            "title": "General Health Checkups",
+            "description": "Doctors and medical professionals conduct health screenings.",
+            "speaker": "Dr. Amit Sharma"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Health Awareness Session",
+            "description": "Educating the community on hygiene and disease prevention.",
+            "speaker": "Sneha Agarwal"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "Apollo Hospitals",
+            "logo": "https://example.com/apollo-logo.jpg",
+            "website": "https://apollohospitals.com",
+            "contributionType": "Medical Supplies"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Health Brochure",
+            "type": "PDF",
+            "link": "https://example.com/resources/health_brochure.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-01T00:00:00Z",
+        "updatedAt": "2025-04-01T00:00:00Z"
+      },
+
+      {
+        "ngoId": "660abcdef123456789abcdef",   
+        "registrationNumber": "NGO-2025-98565",
+        "title": "Empower Women: Vocational Training Workshop",
+        "description": "A hands-on vocational training workshop aimed at empowering women with essential skills for employment and entrepreneurship.",
+        "shortDescription": "A vocational training workshop to empower women with job-ready skills.",
+        "category": "Workshop",
+        "startDate": "2025-06-15T00:00:00Z",
+        "endDate": "2025-06-16T00:00:00Z",
+        "startTime": "10:00 AM",
+        "endTime": "04:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "15 Hope Street",
+            "city": "Delhi",
+            "state": "Delhi",
+            "country": "India",
+            "postalCode": "110001"
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/event-cover.jpg",
+          "gallery": [
+            "https://example.com/event1.jpg",
+            "https://example.com/event2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 100,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "10:00 AM",
+            "title": "Opening Ceremony",
+            "description": "Welcome speech and introduction to the event.",
+            "speaker": "Ravi Kapoor"
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Vocational Skill Training",
+            "description": "Hands-on training session covering various skills.",
+            "speaker": "Meera Sharma"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Financial Independence Talk",
+            "description": "A session on how to achieve financial independence.",
+            "speaker": "Arjun Verma"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "State Bank of India",
+            "logo": "https://example.com/sbi-logo.jpg",
+            "website": "https://sbi.co.in",
+            "contributionType": "Financial Support"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Training Manual",
+            "type": "PDF",
+            "link": "https://example.com/resources/training-manual.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-02T00:00:00Z",
+        "updatedAt": "2025-04-02T00:00:00Z"
+      },
+
+      {
+        "ngoId": "660a5c1b4f1a2b001c3e4567",  
+        "registrationNumber": "NGO-2025-55432",
+        "title": "Free Health Camp for Underprivileged",
+        "description": "Sankalp Seva Trust is organizing a free health camp to provide medical checkups and essential healthcare services to underprivileged communities in Mumbai. This initiative aims to improve public health awareness and ensure medical support for those in need.",
+        "shortDescription": "A free health camp offering medical checkups and consultations for underprivileged communities.",
+        "category": "Community Service",
+        "startDate": "2025-07-15",
+        "endDate": "2025-07-15",
+        "startTime": "09:00 AM",
+        "endTime": "05:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "42 Welfare Road",
+            "city": "Mumbai",
+            "state": "Maharashtra",
+            "country": "India",
+            "postalCode": "400001"
+          },
+          "virtualLink": null,
+          "coordinates": {
+            "latitude": 19.0760,
+            "longitude": 72.8777
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/event-healthcamp.jpg",
+          "gallery": [
+            "https://example.com/event1.jpg",
+            "https://example.com/event2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "09:30 AM",
+            "title": "Inauguration Ceremony",
+            "description": "Opening speech and introduction to the healthcare camp.",
+            "speaker": "Rajesh Mehta"
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Free Medical Checkups",
+            "description": "General health checkups including BP, sugar, and eye testing.",
+            "speaker": "Dr. Neha Singh"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Health Awareness Workshop",
+            "description": "Educating attendees on hygiene, nutrition, and disease prevention.",
+            "speaker": "Dr. Aakash Verma"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "ICICI Bank",
+            "logo": "https://example.com/icici-logo.jpg",
+            "website": "https://www.icicibank.com",
+            "contributionType": "Financial Support"
+          },
+          {
+            "name": "Apollo Hospitals",
+            "logo": "https://example.com/apollo-logo.jpg",
+            "website": "https://www.apollohospitals.com",
+            "contributionType": "Medical Equipment & Staff"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Health Guide",
+            "type": "PDF",
+            "link": "https://example.com/health-guide.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-01T10:00:00Z",
+        "updatedAt": "2025-04-01T10:00:00Z"
+      },
+
+      {
+        "ngoId": "65a12345b6c7890123d45678",   
+        "registrationNumber": "NGO-2025-11223",
+        "title": "Educational Workshop for Underprivileged Children",
+        "description": "A hands-on educational workshop aimed at providing quality learning experiences for underprivileged children. The event will include interactive sessions, storytelling, and creative activities to foster a love for learning.",
+        "shortDescription": "A workshop to empower underprivileged children with quality education through fun and interactive learning.",
+        "category": "Workshop",
+        "startDate": "2025-06-15",
+        "endDate": "2025-06-15",
+        "startTime": "10:00 AM",
+        "endTime": "04:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "Community Hall, 56 Hope Avenue",
+            "city": "Bangalore",
+            "state": "Karnataka",
+            "country": "India",
+            "postalCode": "560001"
+          },
+          "coordinates": {
+            "latitude": 12.9716,
+            "longitude": 77.5946
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/events/workshop-cover.jpg",
+          "gallery": [
+            "https://example.com/events/gallery1.jpg",
+            "https://example.com/events/gallery2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 200,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "10:00 AM",
+            "title": "Welcome & Introduction",
+            "description": "Briefing about the event and its objectives.",
+            "speaker": "Anil Kumar (Founder, Jeevan Jyoti Foundation)"
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Interactive Learning Session",
+            "description": "Fun and engaging activities to encourage learning.",
+            "speaker": "Priya Sharma (Director, Jeevan Jyoti Foundation)"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Creative Workshops",
+            "description": "Art, storytelling, and team-building exercises.",
+            "speaker": "Guest Educators"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "XYZ Corporation",
+            "logo": "https://example.com/sponsors/xyz-logo.jpg",
+            "website": "https://xyzcorporation.com",
+            "contributionType": "Financial Support"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Educational Booklet",
+            "type": "PDF",
+            "link": "https://example.com/resources/booklet.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-01T12:00:00Z",
+        "updatedAt": "2025-04-01T12:00:00Z"
+      },
+
+      {
+        "ngoId": "660d5f3a2f4b3c001e8d5a67",   
+        "registrationNumber": "NGO-2025-77889",
+        "title": "Women Empowerment Workshop",
+        "description": "A hands-on training workshop aimed at equipping women with vocational skills to enhance their financial independence. This event will include sessions on entrepreneurship, financial literacy, and skill development.",
+        "shortDescription": "Empowering women through skill-based training and financial literacy sessions.",
+        "category": "Workshop",
+        "startDate": "2025-06-15",
+        "endDate": "2025-06-16",
+        "startTime": "10:00 AM",
+        "endTime": "04:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "21 Harmony Lane",
+            "city": "Pune",
+            "state": "Maharashtra",
+            "country": "India",
+            "postalCode": "411001"
+          },
+          "virtualLink": "",
+          "coordinates": {
+            "latitude": 18.5204,
+            "longitude": 73.8567
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/events/women-workshop.jpg",
+          "gallery": [
+            "https://example.com/events/gallery1.jpg",
+            "https://example.com/events/gallery2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 100,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "10:00 AM",
+            "title": "Introduction & Keynote Speech",
+            "description": "Welcome speech by the Founder and an overview of the event.",
+            "speaker": "Sneha Patel"
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Financial Literacy for Women",
+            "description": "Understanding financial planning and investment strategies.",
+            "speaker": "Raj Malhotra"
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Lunch Break",
+            "description": "Networking and refreshment session.",
+            "speaker": ""
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Skill-Based Training",
+            "description": "Hands-on training for small-scale business setups.",
+            "speaker": "Kiran Joshi"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "Bank of Baroda",
+            "logo": "https://example.com/sponsors/bob-logo.jpg",
+            "website": "https://bankofbaroda.com",
+            "contributionType": "Financial Support"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Financial Planning Guide",
+            "type": "PDF",
+            "link": "https://example.com/resources/finance-guide.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-03T10:00:00Z",
+        "updatedAt": "2025-04-03T10:00:00Z"
+      },
+
+      {
+        "ngoId": "60a7c7b9d4f3e91a3c8b4567",  
+        "registrationNumber": "NGO-2025-99234", 
+        "title": "Education for All - Fundraiser Gala", 
+        "description": "A grand fundraiser event to support education initiatives for underprivileged children. Join us to make a difference in young lives.", 
+        "shortDescription": "Fundraiser to support education initiatives for underprivileged children.", 
+        "category": "Fundraiser", 
+        "startDate": "2025-09-15T00:00:00Z", 
+        "endDate": "2025-09-15T00:00:00Z", 
+        "startTime": "18:00", 
+        "endTime": "22:00", 
+        "location": {
+          "type": "Physical", 
+          "address": {
+            "street": "15 Bright Future Road", 
+            "city": "Jaipur", 
+            "state": "Rajasthan", 
+            "country": "India", 
+            "postalCode": "302001"
+          }
+        }, 
+        "images": {
+          "coverImage": "https://example.com/events/fundraiser.jpg", 
+          "gallery": [
+            "https://example.com/events/gallery1.jpg", 
+            "https://example.com/events/gallery2.jpg"
+          ]
+        }, 
+        "status": "Scheduled", 
+        "featured": true, 
+        "capacity": 500, 
+        "registrations": {
+          "count": 0, 
+          "list": []
+        }, 
+        "volunteers": [], 
+        "agenda": [
+          {
+            "time": "18:30", 
+            "title": "Opening Ceremony", 
+            "description": "Welcome speech by the Founder, Vikas Sharma.", 
+            "speaker": "Vikas Sharma"
+          }, 
+          {
+            "time": "19:00", 
+            "title": "Success Stories", 
+            "description": "Stories from children who have benefited from Udaan Welfare Society's efforts.", 
+            "speaker": "Pooja Mishra"
+          }, 
+          {
+            "time": "20:00", 
+            "title": "Dinner & Networking", 
+            "description": "A chance to interact with supporters and sponsors.", 
+            "speaker": "N/A"
+          }
+        ], 
+        "sponsors": [
+          {
+            "name": "ABC Corporation", 
+            "logo": "https://example.com/sponsors/abc.jpg", 
+            "website": "https://abccorp.com", 
+            "contributionType": "Financial Support"
+          }
+        ], 
+        "resources": [
+          {
+            "name": "Event Brochure", 
+            "type": "PDF", 
+            "link": "https://example.com/docs/event-brochure.pdf"
+          }
+        ], 
+        "feedback": [], 
+        "socialSharing": {
+          "enabled": true, 
+          "shareCount": 0
+        }, 
+        "createdAt": "2025-07-01T00:00:00Z", 
+        "updatedAt": "2025-07-01T00:00:00Z"
+      },
+
+      {
+        "ngoId": "660f1a2b3c4d5e6f7a8b9c0d",  
+        "registrationNumber": "NGO-2025-90321",
+        "title": "Free Healthcare Camp for Underprivileged",
+        "description": "Join us in our mission to provide free medical check-ups, health screenings, and medicines to underprivileged communities in Bengaluru. Our team of dedicated doctors and healthcare professionals will offer consultations, distribute necessary medicines, and spread awareness about preventive healthcare.",
+        "shortDescription": "A free medical camp providing health check-ups, screenings, and medicines to underprivileged individuals in Bengaluru.",
+        "category": "Community Service",
+        "startDate": "2025-06-15T00:00:00.000Z",
+        "endDate": "2025-06-15T00:00:00.000Z",
+        "startTime": "09:00 AM",
+        "endTime": "05:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "45 Green Hope Lane",
+            "city": "Bengaluru",
+            "state": "Karnataka",
+            "country": "India",
+            "postalCode": "560001"
+          },
+          "coordinates": {
+            "latitude": 12.9716,
+            "longitude": 77.5946
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/events/health-camp.jpg",
+          "gallery": [
+            "https://example.com/events/health-camp1.jpg",
+            "https://example.com/events/health-camp2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "09:30 AM",
+            "title": "Inauguration",
+            "description": "Opening ceremony with a welcome speech from our Founder, Anil Kumar.",
+            "speaker": "Anil Kumar"
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Health Check-ups Begin",
+            "description": "General check-ups, blood pressure, sugar tests, and consultation with doctors.",
+            "speaker": "Dr. Meera Joshi"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Health Awareness Session",
+            "description": "Interactive session on preventive healthcare and hygiene practices.",
+            "speaker": "Vikram Singh"
+          },
+          {
+            "time": "04:30 PM",
+            "title": "Closing Remarks",
+            "description": "Summarizing the impact of the event and future plans.",
+            "speaker": "Anil Kumar"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "ABC Pharmaceuticals",
+            "logo": "https://example.com/sponsors/abc-pharma.jpg",
+            "website": "https://abcpharma.com",
+            "contributionType": "Medicine Donation"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Health Guide PDF",
+            "type": "Document",
+            "link": "https://example.com/resources/health-guide.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-01T12:00:00.000Z",
+        "updatedAt": "2025-04-01T12:00:00.000Z"
+      },
+
+      {
+        "ngoId": "660b2f9f8c9a3d001f0e1234",    
+        "registrationNumber": "NGO-2025-91567",
+        "title": "Education for All: Fundraiser for Underprivileged Children",
+        "description": "Join us in our mission to provide quality education to underprivileged children. This fundraiser will support our goal of educating 100,000 children. The event will feature inspiring stories, interactive sessions, and opportunities to contribute to this noble cause.",
+        "shortDescription": "A fundraiser event to support education for underprivileged children.",
+        "category": "Fundraiser",
+        "startDate": "2025-09-15",
+        "endDate": "2025-09-15",
+        "startTime": "10:00 AM",
+        "endTime": "04:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "Grand Hall, City Center",
+            "city": "Pune",
+            "state": "Maharashtra",
+            "country": "India",
+            "postalCode": "411001"
+          },
+          "virtualLink": null,
+          "coordinates": {
+            "latitude": 18.5204,
+            "longitude": 73.8567
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/event-cover.jpg",
+          "gallery": [
+            "https://example.com/event1.jpg",
+            "https://example.com/event2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "10:00 AM",
+            "title": "Opening Ceremony",
+            "description": "Welcome speech by the Founder Rajesh Iyer.",
+            "speaker": "Rajesh Iyer"
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Panel Discussion: The Importance of Education",
+            "description": "Experts discuss the need for accessible education.",
+            "speaker": "Anita Deshmukh & Guest Panelists"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Fundraising Session",
+            "description": "Live donations and sponsorship opportunities.",
+            "speaker": "Suresh Nair"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "HDFC Bank",
+            "logo": "https://example.com/hdfc-logo.jpg",
+            "website": "https://hdfcbank.com",
+            "contributionType": "Financial Sponsor"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Event Brochure",
+            "type": "PDF",
+            "link": "https://example.com/event-brochure.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-03T12:00:00Z",
+        "updatedAt": "2025-04-03T12:00:00Z"
+      },
+
+      {
+        "ngoId": "660f1a7b2e9f1a001c3e4b56", 
+        "registrationNumber": "NGO-2025-92784",
+        "title": "Women Empowerment Workshop",
+        "description": "A comprehensive workshop aimed at providing vocational training, financial literacy, and self-defense techniques to empower women in underprivileged communities.",
+        "shortDescription": "A workshop to empower women with vocational skills, financial literacy, and self-defense.",
+        "category": "Workshop",
+        "startDate": "2025-07-15T10:00:00.000Z",
+        "endDate": "2025-07-15T16:00:00.000Z",
+        "startTime": "10:00 AM",
+        "endTime": "04:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "10 Upliftment Road",
+            "city": "New Delhi",
+            "state": "Delhi",
+            "country": "India",
+            "postalCode": "110001"
+          },
+          "coordinates": {
+            "latitude": 28.6139,
+            "longitude": 77.2090
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/events/women-empowerment-workshop.jpg",
+          "gallery": [
+            "https://example.com/events/gallery1.jpg",
+            "https://example.com/events/gallery2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 100,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "10:00 AM",
+            "title": "Opening Speech",
+            "description": "Welcome and introduction to the workshop objectives.",
+            "speaker": "Priya Sharma"
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Vocational Training Session",
+            "description": "Hands-on training in tailoring and handicraft making.",
+            "speaker": "Expert Trainers"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Financial Literacy Program",
+            "description": "Guidance on savings, investments, and financial independence.",
+            "speaker": "Rahul Mehta"
+          },
+          {
+            "time": "03:30 PM",
+            "title": "Self-Defense Techniques",
+            "description": "Practical training on self-defense for personal safety.",
+            "speaker": "Sunita Verma"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "Kotak Mahindra Bank",
+            "logo": "https://example.com/sponsors/kotak-logo.jpg",
+            "website": "https://www.kotak.com",
+            "contributionType": "Financial Support"
+          },
+          {
+            "name": "Punjab National Bank",
+            "logo": "https://example.com/sponsors/pnb-logo.jpg",
+            "website": "https://www.pnbindia.in",
+            "contributionType": "Event Sponsorship"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Workshop Guide",
+            "type": "PDF",
+            "link": "https://example.com/resources/workshop-guide.pdf"
+          },
+          {
+            "name": "Financial Literacy Handbook",
+            "type": "PDF",
+            "link": "https://example.com/resources/financial-literacy.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-06-01T12:00:00.000Z",
+        "updatedAt": "2025-06-01T12:00:00.000Z"
+      },
+
+      {
+        "ngoId": "65f8c1e2b4d1a9b123456789", 
+        "registrationNumber": "NGO-2025-93821",
+        "title": "Free Medical Camp for Underprivileged Communities",
+        "description": "Nirmaan Seva Trust is organizing a free medical camp to provide healthcare check-ups, consultations, and medicines to underprivileged communities in Bangalore. The event will feature experienced doctors, healthcare professionals, and volunteers to ensure proper medical attention for those in need.",
+        "shortDescription": "A free medical camp providing healthcare services to underprivileged communities in Bangalore.",
+        "category": "Community Service",
+        "startDate": "2025-06-15T00:00:00.000Z",
+        "endDate": "2025-06-15T00:00:00.000Z",
+        "startTime": "09:00 AM",
+        "endTime": "05:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "45 Green Avenue",
+            "city": "Bangalore",
+            "state": "Karnataka",
+            "country": "India",
+            "postalCode": "560001"
+          },
+          "coordinates": {
+            "latitude": 12.9716,
+            "longitude": 77.5946
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/medical-camp-cover.jpg",
+          "gallery": [
+            "https://example.com/medical-camp1.jpg",
+            "https://example.com/medical-camp2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "09:00 AM",
+            "title": "Event Opening & Registration",
+            "description": "Participants arrive and register for the medical camp.",
+            "speaker": "Event Coordinator"
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Health Check-ups Begin",
+            "description": "Doctors and healthcare professionals conduct general health screenings.",
+            "speaker": "Dr. Vikram Singh"
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Lunch Break",
+            "description": "Lunch provided for participants and volunteers.",
+            "speaker": "N/A"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Specialist Consultations",
+            "description": "Patients consult specialists in different medical fields.",
+            "speaker": "Dr. Meera Joshi"
+          },
+          {
+            "time": "04:30 PM",
+            "title": "Closing & Distribution of Medicines",
+            "description": "Essential medicines provided to patients as per doctor’s prescriptions.",
+            "speaker": "Medical Team"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "ICICI Foundation",
+            "logo": "https://example.com/icici-logo.jpg",
+            "website": "https://icicifoundation.org",
+            "contributionType": "Financial Support"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Health Awareness Brochure",
+            "type": "PDF",
+            "link": "https://example.com/health-awareness.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-01T00:00:00.000Z",
+        "updatedAt": "2025-04-01T00:00:00.000Z"
+      },
+
+      {
+        "ngoId": "660b2f8f4d9f2e0012345678",    
+        "registrationNumber": "NGO-2025-94567",
+        "title": "Education for All - Fundraising Event",
+        "description": "Join us in our mission to provide quality education to underprivileged children. This fundraising event aims to gather resources for setting up new learning centers and providing scholarships to students.",
+        "shortDescription": "A fundraiser to support education initiatives for underprivileged children.",
+        "category": "Fundraiser",
+        "startDate": "2025-07-10",
+        "endDate": "2025-07-10",
+        "startTime": "10:00 AM",
+        "endTime": "05:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "22 Harmony Lane",
+            "city": "Mumbai",
+            "state": "Maharashtra",
+            "country": "India",
+            "postalCode": "400001"
+          },
+          "virtualLink": null,
+          "coordinates": {
+            "latitude": 19.0760,
+            "longitude": 72.8777
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/event-cover.jpg",
+          "gallery": [
+            "https://example.com/event-gallery1.jpg",
+            "https://example.com/event-gallery2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "10:30 AM",
+            "title": "Opening Speech",
+            "description": "Welcome note and event introduction by Arun Kumar, Founder.",
+            "speaker": "Arun Kumar"
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Panel Discussion",
+            "description": "Discussion on 'Challenges in Education for Underprivileged Children'.",
+            "speaker": "Sanya Mehta"
+          },
+          {
+            "time": "01:00 PM",
+            "title": "Lunch Break",
+            "description": "Networking and refreshment break.",
+            "speaker": null
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Success Stories",
+            "description": "Beneficiaries share their journey and impact of Sarthak Foundation.",
+            "speaker": "Rohit Das"
+          },
+          {
+            "time": "03:30 PM",
+            "title": "Fundraising Auction",
+            "description": "Live fundraising auction for the cause.",
+            "speaker": "Guest Host"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "Axis Bank",
+            "logo": "https://example.com/sponsor-axisbank.jpg",
+            "website": "https://www.axisbank.com",
+            "contributionType": "Financial Support"
+          },
+          {
+            "name": "HDFC Bank",
+            "logo": "https://example.com/sponsor-hdfcbank.jpg",
+            "website": "https://www.hdfcbank.com",
+            "contributionType": "Event Venue Sponsorship"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Event Brochure",
+            "type": "PDF",
+            "link": "https://example.com/event-brochure.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-06-01",
+        "updatedAt": "2025-06-01"
+      },
+
+      {
+        "ngoId": "660f3c28b15c4b001f3d5a60",  
+        "registrationNumber": "NGO-2025-98234",
+        "title": "Women's Financial Literacy Workshop",
+        "description": "A workshop dedicated to educating women about financial independence, savings, investments, and entrepreneurship. The event will include expert sessions, interactive activities, and networking opportunities.",
+        "shortDescription": "Empowering women with financial knowledge and entrepreneurship skills.",
+        "category": "Workshop",
+        "startDate": "2025-05-15T09:00:00Z",
+        "endDate": "2025-05-15T17:00:00Z",
+        "startTime": "09:00 AM",
+        "endTime": "05:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "Community Hall, 12 Sunrise Road",
+            "city": "New Delhi",
+            "state": "Delhi",
+            "country": "India",
+            "postalCode": "110001"
+          },
+          "coordinates": {
+            "latitude": 28.6139,
+            "longitude": 77.2090
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/events/financial-literacy-workshop.jpg",
+          "gallery": [
+            "https://example.com/events/gallery1.jpg",
+            "https://example.com/events/gallery2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 100,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "09:30 AM",
+            "title": "Introduction to Financial Planning",
+            "description": "Understanding the basics of financial management, budgeting, and savings.",
+            "speaker": "Ananya Sharma (Founder, Ujjwal Bharat Foundation)"
+          },
+          {
+            "time": "11:00 AM",
+            "title": "Investing for the Future",
+            "description": "Exploring investment options like mutual funds, stocks, and government schemes.",
+            "speaker": "Vikash Gupta (President, Ujjwal Bharat Foundation)"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Women Entrepreneurs: Success Stories",
+            "description": "Real-life stories of successful women entrepreneurs and their journeys.",
+            "speaker": "Rekha Mehta (Secretary, Ujjwal Bharat Foundation)"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "Punjab National Bank",
+            "logo": "https://example.com/sponsors/pnb-logo.jpg",
+            "website": "https://pnbindia.in",
+            "contributionType": "Financial Sponsorship"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Financial Planning Guide",
+            "type": "PDF",
+            "link": "https://example.com/resources/financial-guide.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-10T10:00:00Z",
+        "updatedAt": "2025-04-10T10:00:00Z"
+      },
+
+      {
+        "ngoId": "660a1b2c3d4e5f6789012345",   
+        "registrationNumber": "NGO-2025-67543",
+        "title": "Green Future Tree Plantation Drive",
+        "description": "Join us in our mission to plant 10,000 trees in Jaipur. This initiative aims to combat climate change and promote environmental sustainability.",
+        "shortDescription": "A large-scale tree plantation drive to make Jaipur greener.",
+        "category": "Community Service",
+        "startDate": "2025-07-15T00:00:00Z",
+        "endDate": "2025-07-15T00:00:00Z",
+        "startTime": "08:00 AM",
+        "endTime": "02:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "45 Green Avenue",
+            "city": "Jaipur",
+            "state": "Rajasthan",
+            "country": "India",
+            "postalCode": "302001"
+          },
+          "coordinates": {
+            "latitude": 26.9124,
+            "longitude": 75.7873
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/event-tree-plantation.jpg",
+          "gallery": [
+            "https://example.com/event1.jpg",
+            "https://example.com/event2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "08:00 AM",
+            "title": "Opening Ceremony",
+            "description": "Introduction and welcome speech by the founder.",
+            "speaker": "Rajesh Verma"
+          },
+          {
+            "time": "09:00 AM",
+            "title": "Tree Plantation",
+            "description": "Volunteers will plant trees in designated areas.",
+            "speaker": "Meenal Kapoor"
+          },
+          {
+            "time": "01:30 PM",
+            "title": "Closing Remarks",
+            "description": "Acknowledgments and future plans for green initiatives.",
+            "speaker": "Kunal Bansal"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "Green Earth Corp",
+            "logo": "https://example.com/sponsor-logo.jpg",
+            "website": "https://greenearth.com",
+            "contributionType": "Financial Support"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Tree Plantation Guide",
+            "type": "PDF",
+            "link": "https://example.com/resources/tree-guide.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-01T10:00:00Z",
+        "updatedAt": "2025-04-01T10:00:00Z"
+      },
+
+      {
+        "ngoId": "660f8a2b12e34b7890123456",     
+        "registrationNumber": "NGO-2025-67890",
+        "title": "Green Future: Afforestation Drive",
+        "description": "Navjyoti Kalyan Sanstha is organizing a large-scale afforestation drive to plant 10,000 trees in and around Bhopal. Join us in making the city greener and healthier.",
+        "shortDescription": "A tree plantation drive aiming to plant 10,000 trees for a greener environment.",
+        "category": "Community Service",
+        "startDate": "2025-08-15T08:00:00.000Z",
+        "endDate": "2025-08-15T16:00:00.000Z",
+        "startTime": "08:00 AM",
+        "endTime": "04:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "Eco Park, Nehru Nagar",
+            "city": "Bhopal",
+            "state": "Madhya Pradesh",
+            "country": "India",
+            "postalCode": "462003"
+          },
+          "coordinates": {
+            "latitude": 23.2599,
+            "longitude": 77.4126
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/event-cover.jpg",
+          "gallery": [
+            "https://example.com/event1.jpg",
+            "https://example.com/event2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "08:00 AM",
+            "title": "Inauguration Ceremony",
+            "description": "Opening speech by Rajeev Tandon, Founder.",
+            "speaker": "Rajeev Tandon"
+          },
+          {
+            "time": "09:00 AM",
+            "title": "Tree Plantation",
+            "description": "Participants will start planting trees in designated areas.",
+            "speaker": "Navjyoti Kalyan Team"
+          },
+          {
+            "time": "12:00 PM",
+            "title": "Lunch Break",
+            "description": "Healthy vegetarian lunch for all participants.",
+            "speaker": "N/A"
+          },
+          {
+            "time": "02:00 PM",
+            "title": "Sustainability Workshop",
+            "description": "Discussion on maintaining planted trees and the impact of afforestation.",
+            "speaker": "Environmental Experts"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "Green Earth Foundation",
+            "logo": "https://example.com/sponsor-logo.jpg",
+            "website": "https://greenearthfoundation.org",
+            "contributionType": "Financial Support"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Tree Plantation Guide",
+            "type": "PDF",
+            "link": "https://example.com/plantation-guide.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-07-01T10:00:00.000Z",
+        "updatedAt": "2025-07-01T10:00:00.000Z"
+      },
+
+      {
+        "ngoId": "661f1a2b3c4d5e6f7g8h9i0j",  
+        "registrationNumber": "NGO-2025-45678",
+        "title": "Free Health Check-up Camp",
+        "description": "A community health camp offering free check-ups, medical consultations, and awareness sessions on preventive healthcare.",
+        "shortDescription": "A free health camp with check-ups and medical consultations.",
+        "category": "Community Service",
+        "startDate": "2025-07-10",
+        "endDate": "2025-07-10",
+        "startTime": "09:00 AM",
+        "endTime": "05:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "Community Hall, Sector 12",
+            "city": "Jaipur",
+            "state": "Rajasthan",
+            "country": "India",
+            "postalCode": "302001"
+          },
+          "coordinates": {
+            "latitude": 26.9124,
+            "longitude": 75.7873
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/events/health-camp.jpg",
+          "gallery": [
+            "https://example.com/events/gallery1.jpg",
+            "https://example.com/events/gallery2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "09:30 AM",
+            "title": "Opening Ceremony",
+            "description": "Welcome speech and introduction of healthcare professionals.",
+            "speaker": "Dr. Ramesh Mehta"
+          },
+          {
+            "time": "10:00 AM",
+            "title": "Health Check-ups Begin",
+            "description": "General health screenings including BP, sugar, and BMI tests.",
+            "speaker": "Healthcare Team"
+          },
+          {
+            "time": "12:00 PM",
+            "title": "Awareness Session on Women's Health",
+            "description": "Discussion on maternal health and common health issues in women.",
+            "speaker": "Dr. Anjali Verma"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "Axis Bank",
+            "logo": "https://example.com/sponsors/axis-bank.jpg",
+            "website": "https://www.axisbank.com",
+            "contributionType": "Financial Support"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Health Brochure",
+            "type": "PDF",
+            "link": "https://example.com/resources/health-brochure.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-06-01T10:00:00Z",
+        "updatedAt": "2025-06-01T10:00:00Z"
+      },
+
+      {
+        "ngoId": "60d5ec49f72b2a001c8a72a5",   
+        "registrationNumber": "NGO-2025-56789",
+        "title": "Tree Plantation Drive",
+        "description": "A community-driven initiative to plant trees and raise awareness about afforestation. Join us in making the planet greener!",
+        "shortDescription": "Join our tree plantation drive to contribute to a greener planet.",
+        "category": "Community Service",
+        "startDate": "2025-06-15",
+        "endDate": "2025-06-15",
+        "startTime": "08:00 AM",
+        "endTime": "12:00 PM",
+        "location": {
+          "type": "Physical",
+          "address": {
+            "street": "Central Park",
+            "city": "Pune",
+            "state": "Maharashtra",
+            "country": "India",
+            "postalCode": "411001"
+          },
+          "coordinates": {
+            "latitude": 18.5204,
+            "longitude": 73.8567
+          }
+        },
+        "images": {
+          "coverImage": "https://example.com/tree-plantation.jpg",
+          "gallery": [
+            "https://example.com/event1.jpg",
+            "https://example.com/event2.jpg"
+          ]
+        },
+        "status": "Scheduled",
+        "featured": true,
+        "capacity": 500,
+        "registrations": {
+          "count": 0,
+          "list": []
+        },
+        "volunteers": [],
+        "agenda": [
+          {
+            "time": "08:00 AM",
+            "title": "Welcome and Introduction",
+            "description": "Introduction to the event and objectives.",
+            "speaker": "Rajesh Kumar"
+          },
+          {
+            "time": "08:30 AM",
+            "title": "Tree Plantation Begins",
+            "description": "Volunteers will start planting trees in designated areas.",
+            "speaker": "Neha Sharma"
+          },
+          {
+            "time": "11:30 AM",
+            "title": "Closing Remarks and Refreshments",
+            "description": "Wrap-up and refreshment distribution.",
+            "speaker": "Amit Verma"
+          }
+        ],
+        "sponsors": [
+          {
+            "name": "Eco Green Pvt Ltd",
+            "logo": "https://example.com/sponsor-logo.jpg",
+            "website": "https://ecogreen.com",
+            "contributionType": "Financial Support"
+          }
+        ],
+        "resources": [
+          {
+            "name": "Tree Plantation Guide",
+            "type": "PDF",
+            "link": "https://example.com/tree-guide.pdf"
+          }
+        ],
+        "feedback": [],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 0
+        },
+        "createdAt": "2025-04-03T12:00:00Z",
+        "updatedAt": "2025-04-03T12:00:00Z"
+      },
+
+      {
+        "ngoId": "NGO-2025-70405",
+        "registrationNumber": "RJ/2021/0045021",
+        "donatecardID": "DC-EDU-0001",
+        "title": "Books Beyond Borders",
+        "description": "This campaign is focused on distributing educational materials to underprivileged students in remote regions of India. We aim to deliver 10,000 books, notebooks, and stationery to promote literacy and reduce dropout rates.",
+        "shortDescription": "Provide 10,000+ books & supplies to rural children to support their education journey.",
+        "category": "Education",
+        "targetAmount": 300000,
+        "raisedAmount": 65000,
+        "startDate": "2025-04-01T00:00:00Z",
+        "endDate": "2025-07-01T00:00:00Z",
+        "images": {
+          "coverImage": "https://example.org/images/books-campaign-cover.jpg",
+          "gallery": [
+            "https://example.org/images/books1.jpg",
+            "https://example.org/images/classroom2.jpg"
+          ]
+        },
+        "status": "Active",
+        "featured": true,
+        "donorCount": 78,
+        "updates": [
+          {
+            "title": "Campaign Launch!",
+            "content": "We've officially kicked off our Books Beyond Borders campaign. Thanks to our early donors!",
+            "date": "2025-04-02T00:00:00Z"
+          }
+        ],
+        "beneficiaries": {
+          "count": 1200,
+          "description": "Rural school children aged 6-14 from 8 districts in Rajasthan and Gujarat."
+        },
+        "goals": [
+          {
+            "title": "Distribute first 5,000 books",
+            "description": "Delivering to 4 primary schools in Jalore district.",
+            "targetAmount": 150000,
+            "isCompleted": false
+          }
+        ],
+        "faqs": [
+          {
+            "question": "How will books be distributed?",
+            "answer": "Through local school visits and NGO partnerships in rural areas."
+          }
+        ],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 41
+        },
+        "createdAt": "2025-03-25T00:00:00Z",
+        "updatedAt": "2025-04-02T00:00:00Z"
+      },
+
+      {
+        "ngoId": "NGO-2025-70405",
+        "registrationNumber": "RJ/2022/0078980",
+        "donatecardID": "DC-HLTH-0021",
+        "title": "Clean Water, Healthy Lives",
+        "description": "Many villages still lack access to safe drinking water. This campaign will install 20 water purification units in arsenic-affected areas of Bihar, benefitting over 8,000 people.",
+        "shortDescription": "Install 20 purification units in rural Bihar for clean, arsenic-free drinking water.",
+        "category": "Healthcare",
+        "targetAmount": 500000,
+        "raisedAmount": 125000,
+        "startDate": "2025-03-15T00:00:00Z",
+        "endDate": "2025-08-01T00:00:00Z",
+        "images": {
+          "coverImage": "https://example.org/images/water-project.jpg",
+          "gallery": [
+            "https://example.org/images/unit-installation.jpg",
+            "https://example.org/images/village-women.jpg"
+          ]
+        },
+        "status": "Active",
+        "featured": false,
+        "donorCount": 102,
+        "updates": [
+          {
+            "title": "Purifier #1 Installed!",
+            "content": "Our first clean water system was successfully installed in Araria, Bihar!",
+            "date": "2025-03-28T00:00:00Z"
+          }
+        ],
+        "beneficiaries": {
+          "count": 8000,
+          "description": "Villagers in 5 high-risk zones across Araria, Madhepura, and Katihar."
+        },
+        "goals": [
+          {
+            "title": "Install first 10 units",
+            "description": "Prioritizing areas with highest arsenic contamination.",
+            "targetAmount": 250000,
+            "isCompleted": false
+          }
+        ],
+        "faqs": [
+          {
+            "question": "How long will the purifiers last?",
+            "answer": "Each unit is expected to operate for at least 5 years with minimal maintenance."
+          }
+        ],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 67
+        },
+        "createdAt": "2025-03-10T00:00:00Z",
+        "updatedAt": "2025-04-03T00:00:00Z"
+      },
+
+      {
+        "ngoId": "NGO-2025-70405",
+        "registrationNumber": "RJ/2020/0023155",
+        "donatecardID": "DC-WOMEN-0030",
+        "title": "Green Roofs for Women Shelters",
+        "description": "We are creating sustainable green rooftop gardens on women’s shelters to improve their mental well-being and reduce heat stress during summer. This initiative will target 10 shelters in Delhi and NCR.",
+        "shortDescription": "Build rooftop gardens for 10 women’s shelters for sustainability and mental wellness.",
+        "category": "Women Empowerment",
+        "targetAmount": 400000,
+        "raisedAmount": 98000,
+        "startDate": "2025-04-05T00:00:00Z",
+        "endDate": "2025-09-10T00:00:00Z",
+        "images": {
+          "coverImage": "https://example.org/images/green-roof.jpg",
+          "gallery": [
+            "https://example.org/images/garden1.jpg",
+            "https://example.org/images/volunteers-roof.jpg"
+          ]
+        },
+        "status": "Active",
+        "featured": true,
+        "donorCount": 59,
+        "updates": [
+          {
+            "title": "First Shelter Identified",
+            "content": "We’ve finalized our first location: a shelter in Saket, Delhi. Preparations underway!",
+            "date": "2025-04-06T00:00:00Z"
+          }
+        ],
+        "beneficiaries": {
+          "count": 600,
+          "description": "Women and children residing in short-term and long-term shelters across Delhi NCR."
+        },
+        "goals": [
+          {
+            "title": "Build green roof on first 3 shelters",
+            "description": "Focus on locations facing extreme summer heat.",
+            "targetAmount": 180000,
+            "isCompleted": false
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Who maintains the green roofs?",
+            "answer": "Local volunteers and trained shelter residents will maintain them with support from staff."
+          }
+        ],
+        "socialSharing": {
+          "enabled": true,
+          "shareCount": 34
+        },
+        "createdAt": "2025-04-01T00:00:00Z",
+        "updatedAt": "2025-04-05T00:00:00Z"
+      }
+      
+]

@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "ansi-styles": "^6.2.1",
+    "supports-color": "^9.4.0"
+  }
+}
